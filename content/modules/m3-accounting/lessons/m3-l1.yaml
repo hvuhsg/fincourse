@@ -1,0 +1,30 @@
+id: m3-l1
+title: The accounting equation
+duration: 6
+cards:
+  - type: intro
+    emoji: ⚖️
+    title: Assets = Liabilities + Equity
+    body: Every transaction must keep this equation balanced. Memorize it; it's the foundation of double-entry.
+  - type: concept
+    title: Double-entry in plain English
+    body: >-
+      Every transaction touches at least two accounts. Buy inventory with cash: inventory↑, cash↓. Take a loan: cash↑,
+      debt↑.
+    callout:
+      title: Why this matters
+      body: 'It makes errors detectable: if the equation breaks, something is wrong.'
+  - type: example
+    title: Walk through three transactions
+    problem: 'Start: A=100, L=40, E=60.'
+    steps:
+      - label: Borrow ₪20
+        body: Cash +20, Debt +20.
+        formula: A=120, L=60, E=60
+      - label: Buy ₪30 inventory with cash
+        body: Inventory +30, Cash −30.
+        formula: A=120, L=60, E=60
+      - label: Sell inventory for ₪50 cash; cost was ₪30
+        body: Cash +50, Inventory −30, Equity +20 (profit).
+        formula: A=140, L=60, E=80
+    answer: Equation balances at every step.

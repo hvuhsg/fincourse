@@ -1,0 +1,339 @@
+id: m0-l2
+title:
+  en: Exponents, logs & growth
+  he: חזקות, לוגריתמים וצמיחה
+duration: 10
+cards:
+  - type: intro
+    emoji: 📈
+    title:
+      en: Exponents and logs
+      he: חזקות ולוגריתמים
+    body:
+      en: >-
+        Compounding is just exponentiation. Logs let us un-do exponents and solve for time or rate. Two operations — and
+        you have most of finance math.
+      he: >-
+        ריבית דריבית היא פשוט העלאה בחזקה. לוגריתמים מאפשרים להפוך חזקות ולפתור עבור זמן או ריבית. שתי פעולות — ויש
+        בידיכם את רוב המתמטיקה של המימון.
+  - type: concept
+    eyebrow:
+      en: Term — exponent
+      he: מושג — חזקה
+    title:
+      en: 'Exponent: how many times you multiply'
+      he: 'חזקה: כמה פעמים מכפילים'
+    body:
+      en: >-
+        In aⁿ, the base a is multiplied by itself n times. So 1.05⁴ = 1.05 × 1.05 × 1.05 × 1.05 ≈ 1.2155. In finance,
+        the base is usually (1 + interest rate) and n is the number of periods.
+      he: >-
+        ב-aⁿ, הבסיס a מוכפל בעצמו n פעמים. כך 1.05⁴ = 1.05 × 1.05 × 1.05 × 1.05 ≈ 1.2155. במימון, הבסיס הוא בדרך כלל (1
+        + ריבית) ו-n הוא מספר התקופות.
+    callout:
+      title:
+        en: Why this matters
+        he: למה זה משנה
+      body:
+        en: >-
+          Money that grows by a percentage each year is multiplied by (1 + r) each year. After n years, it is multiplied
+          by (1 + r)ⁿ — pure exponent.
+        he: כסף שצומח באחוז קבוע בכל שנה מוכפל ב-(1 + r) בכל שנה. אחרי n שנים, הוא מוכפל ב-(1 + r)ⁿ — חזקה במלוא הדרה.
+  - type: concept
+    eyebrow:
+      en: Term — logarithm
+      he: מושג — לוגריתם
+    title:
+      en: 'Logarithm: the question "what exponent?"'
+      he: 'לוגריתם: השאלה "איזו חזקה?"'
+    body:
+      en: >-
+        log_a(b) asks: "to what power do I raise a to get b?" If 10² = 100, then log₁₀(100) = 2. The natural log (ln)
+        uses base e ≈ 2.71828; it is the one finance uses by default because of continuous compounding.
+      he: >-
+        log_a(b) שואל: "באיזו חזקה צריך להעלות את a כדי לקבל b?" אם 10² = 100, אז log₁₀(100) = 2. הלוגריתם הטבעי (ln)
+        משתמש בבסיס e ≈ 2.71828; זה הלוגריתם שבו משתמש המימון כברירת מחדל בגלל ריבית דריבית רציפה.
+    formula: log(aⁿ) = n · log(a)
+    callout:
+      title:
+        en: The one rule that matters
+        he: הכלל החשוב היחיד
+      body:
+        en: >-
+          log of a power = the power times the log. This lets us solve for n when n is stuck in an exponent — exactly
+          the situation in time-to-double or time-to-target problems.
+        he: >-
+          לוג של חזקה = החזקה כפול הלוג. זה מאפשר לפתור עבור n כש-n תקוע בחזקה — בדיוק המצב בבעיות "כמה זמן עד שהכסף
+          יוכפל" או "כמה זמן עד שאגיע ליעד".
+  - type: formula
+    eyebrow:
+      en: Building block
+      he: אבן בניין
+    title:
+      en: 'The growth factor: (1 + r)ⁿ'
+      he: 'גורם הצמיחה: (1 + r)ⁿ'
+    body:
+      en: >-
+        Before the full compounding formula, master this little piece on its own. (1 + r)ⁿ is the multiplier that grows
+        ₪1 into something bigger over n periods. You'll see it inside the FV formula, bond pricing, mortgage payments,
+        NPV — everywhere. Treat it as a single number you can compute.
+      he: >-
+        לפני נוסחת ריבית-דריבית המלאה, תכירו את החלק הקטן הזה לבדו. (1 + r)ⁿ הוא המכפיל שמצמיח ₪1 לסכום גדול יותר במשך n
+        תקופות. תראו אותו בתוך נוסחת FV, בתמחור אג״ח, בתשלומי משכנתא, ב-NPV — בכל מקום. חשבו עליו כעל מספר יחיד שאפשר
+        לחשב.
+    segments:
+      - text: '(1 + '
+      - text: r
+        part: rate
+      - text: )
+      - text: ⁿ
+        part: 'n'
+    parts:
+      - id: rate
+        label:
+          en: Rate per period (r)
+          he: הריבית לתקופה (r)
+        body:
+          en: >-
+            Notice the +1. (1 + r) is your money's multiplier for ONE period. At r = 7%, ₪1 becomes ₪1.07 — the ₪1 is
+            the principal you keep, the 0.07 is the interest. Forgetting the +1 is the most common mistake in
+            compounding problems.
+          he: >-
+            שימו לב ל-+1. (1 + r) הוא המכפיל של הכסף שלכם לתקופה אחת. ב-r=7%, ₪1 הופך ל-₪1.07 — ה-₪1 זו הקרן שנשארת
+            אצלכם, וה-0.07 זו הריבית. שכחת ה-+1 היא הטעות הנפוצה ביותר בבעיות ריבית-דריבית.
+      - id: 'n'
+        label:
+          en: Number of periods (n)
+          he: מספר תקופות (n)
+        body:
+          en: >-
+            n in the exponent means you multiply by (1 + r) once for each period. (1.07)² isn't 1.14 — it's 1.07 × 1.07
+            = 1.1449. The extra 0.0049 IS compounding: interest earning interest. The bigger n gets, the wider that gap.
+          he: >-
+            n בחזקה אומר שאתם מכפילים ב-(1 + r) פעם אחת לכל תקופה. (1.07)² אינו 1.14 — זה 1.07 × 1.07 = 1.1449. ה-0.0049
+            הנוספים הם בדיוק ריבית-דריבית: ריבית שמרוויחה ריבית. ככל ש-n גדל, הפער הזה מתרחב.
+    variables:
+      - id: rate
+        label:
+          en: '% per period'
+          he: '% לתקופה'
+        default: 7
+        min: 0
+        max: 20
+        step: 0.5
+        suffix: '%'
+      - id: 'n'
+        label:
+          en: periods
+          he: תקופות
+        default: 10
+        min: 1
+        max: 60
+        step: 1
+    compute: growth-factor
+    outputPart: (1+r)ⁿ
+    outputSuffix: ×
+    outputDecimals: 2
+  - type: formula
+    title:
+      en: The compounding formula
+      he: נוסחת ריבית דריבית
+    body:
+      en: >-
+        PV today, grown at rate r per period for n periods, becomes FV. This single equation underlies time value of
+        money, bond pricing, and most of finance. Tap each part — and drag the sliders to see how it behaves.
+      he: >-
+        PV היום, צומח בריבית r לתקופה במשך n תקופות, הופך ל-FV. המשוואה הזו לבדה היא הבסיס לערך הזמן של הכסף, תמחור
+        אג״ח, ורוב המימון. לחצו על כל חלק — והזיזו את המחוונים כדי לראות איך זה מתנהג.
+    segments:
+      - text: FV
+        part: FV
+      - text: '  =  '
+      - text: PV
+        part: PV
+      - text: ' × (1 + '
+      - text: r
+        part: rate
+      - text: )
+      - text: ⁿ
+        part: 'n'
+    parts:
+      - id: FV
+        label:
+          en: Future Value
+          he: ערך עתידי
+        body:
+          en: >-
+            What your money grows into. This is the answer the formula gives you — the size of the pot at the end of n
+            periods.
+          he: הסכום שאליו הכסף שלכם גדל. זו התשובה שהנוסחה נותנת — גודל ה"קופה" בסוף n תקופות.
+      - id: PV
+        label:
+          en: Present Value
+          he: ערך נוכחי
+        body:
+          en: >-
+            What you start with today. Doubling PV doubles FV — the formula scales linearly in PV. The work the rate and
+            time do is multiplicative on top of this.
+          he: >-
+            הסכום שאיתו אתם מתחילים היום. הכפלת PV מכפילה את FV — הנוסחה ליניארית ב-PV. העבודה של הריבית והזמן מתבצעת על
+            גבי הסכום הזה באופן כפלי.
+      - id: rate
+        label:
+          en: Rate per period (r)
+          he: הריבית לתקופה (r)
+        body:
+          en: >-
+            The growth rate per period (often per year). Crucially, you add 1 — the (1 + r) factor includes both the
+            original principal AND the interest. Forgetting the +1 is the most common mistake.
+          he: >-
+            שיעור הצמיחה לתקופה (לרוב שנתי). חשוב: מוסיפים 1 — הגורם (1 + r) כולל גם את הקרן וגם את הריבית. שכחת ה-+1
+            היא הטעות הנפוצה ביותר.
+      - id: 'n'
+        label:
+          en: Number of periods (n)
+          he: מספר תקופות (n)
+        body:
+          en: >-
+            Time, sitting in the exponent. This is what makes compounding nonlinear: doubling n doesn't double FV, it
+            squares the growth factor. Small differences in n produce huge differences in FV — that's the engine of
+            long-term investing.
+          he: >-
+            הזמן, יושב בחזקה. זה מה שהופך את ריבית-דריבית ללא-ליניארית: הכפלת n לא מכפילה את FV אלא מעלה את גורם הצמיחה
+            בריבוע. הבדלים קטנים ב-n יוצרים הבדלים עצומים ב-FV — זה המנוע של השקעה ארוכת טווח.
+    variables:
+      - id: PV
+        label:
+          en: starting amount
+          he: סכום התחלתי
+        default: 50000
+        min: 1000
+        max: 200000
+        step: 1000
+        prefix: ₪
+      - id: rate
+        label:
+          en: '% per year'
+          he: '% לשנה'
+        default: 7
+        min: 0
+        max: 20
+        step: 0.5
+        suffix: '%'
+      - id: 'n'
+        label:
+          en: years
+          he: שנים
+        default: 38
+        min: 1
+        max: 60
+        step: 1
+    compute: fv-compound
+    outputPart: FV
+    outputPrefix: ₪
+  - type: concept
+    title:
+      en: Solving for time with logs
+      he: פתרון עבור זמן באמצעות לוגריתמים
+    body:
+      en: 'If you know PV, FV and r and want n, take logs of both sides:'
+      he: 'אם ידועים PV, FV ו-r ורוצים למצוא את n, לוקחים לוג משני הצדדים:'
+    formula: n  =  log(FV / PV) / log(1 + r)
+    callout:
+      title:
+        en: Rule of 72
+        he: כלל ה-72
+      body:
+        en: >-
+          A doubling takes ~72 / r%  years. At r=8%, money doubles in ~9 years. It's an approximation of the log formula
+          above (the real divisor is 100·ln(2) ≈ 69.3, but 72 has nicer factors).
+        he: >-
+          הכפלת כסף לוקחת בערך 72 / r% שנים. ב-r=8%, הכסף מוכפל בכ-9 שנים. זוהי קירוב לנוסחת הלוגריתם למעלה (המחלק
+          האמיתי הוא 100·ln(2) ≈ 69.3, אבל ל-72 יש מחלקים נוחים יותר).
+  - type: example
+    title:
+      en: 'Story: Sarah''s grandmother'
+      he: 'סיפור: סבתא של שרה'
+    problem:
+      en: >-
+        Sarah is 22 and just graduated. Her grandmother gives her ₪50,000 with one rule: don't touch it until you are
+        60. Sarah finds an index fund that returns 7% per year. How much will she have at 60?
+      he: >-
+        שרה בת 22 ובדיוק סיימה תואר. סבתא נותנת לה ₪50,000 עם כלל אחד: לא לגעת עד גיל 60. שרה מוצאת קרן מחקה שמניבה 7%
+        בשנה. כמה יהיה לה בגיל 60?
+    steps:
+      - label:
+          en: What we know
+          he: מה ידוע
+        body:
+          en: PV = ₪50,000, r = 7%, n = 60 − 22 = 38 years.
+          he: PV = ₪50,000, r = 7%, n = 60 − 22 = 38 שנים.
+      - label:
+          en: Apply the formula
+          he: יישום הנוסחה
+        body:
+          en: FV = 50,000 × (1.07)^38.
+          he: FV = 50,000 × (1.07)^38.
+        formula: 50,000 × 13.79 = ₪689,627
+      - label:
+          en: What's wild
+          he: מה מטורף בזה
+        body:
+          en: >-
+            Sarah didn't add a single shekel. Compounding turned ₪50k into nearly ₪690k. This is why advisors keep
+            saying 'time in the market beats timing the market.'
+          he: >-
+            שרה לא הוסיפה שקל אחד. ריבית דריבית הפכה ₪50,000 לכמעט ₪690,000. בגלל זה יועצים חוזרים ומדגישים: "זמן בשוק
+            מנצח תזמון של השוק".
+    answer:
+      en: ~₪689,627 — about 14× the gift
+      he: בערך ₪689,627 — פי 14 מהמתנה
+  - type: numericPractice
+    title:
+      en: Try it yourself
+      he: נסו בעצמכם
+    body:
+      en: You invest ₪10,000 at 7% per year compounded annually. What is the FV in 20 years?
+      he: אתם משקיעים ₪10,000 ב-7% לשנה עם ריבית דריבית שנתית. מהו ה-FV בעוד 20 שנה?
+    label:
+      en: FV in ₪
+      he: FV ב-₪
+    answer: 38697
+    tolerance: 200
+    hint:
+      en: 10,000 × 1.07^20. Use the compound formula.
+      he: 10,000 × 1.07^20. השתמשו בנוסחת הריבית דריבית.
+    prefix: ₪
+  - type: concept
+    title:
+      en: Continuous compounding
+      he: ריבית דריבית רציפה
+    body:
+      en: >-
+        When compounding becomes infinitely frequent, (1 + r/m)^(mn) → eʳⁿ. The "e" you see in option pricing comes from
+        here. For most exam questions you use annual compounding; continuous shows up in derivatives.
+      he: >-
+        כאשר תדירות הצבירה הופכת לאינסופית, (1 + r/m)^(mn) → eʳⁿ. ה-"e" שמופיע בתמחור אופציות מגיע מכאן. ברוב שאלות
+        המבחן משתמשים בצבירה שנתית; רציפה מופיעה בנגזרים.
+    formula: FV  =  PV × eʳⁿ
+  - type: check
+    q:
+      type: mc
+      question:
+        en: Which is largest after 1 year if r = 10% nominal?
+        he: מה הגדול ביותר אחרי שנה אם r = 10% נומינלי?
+      choices:
+        - en: 'Annual compounding: ₪110.00'
+          he: 'ריבית שנתית: ₪110.00'
+        - en: 'Quarterly compounding: ₪110.38'
+          he: 'ריבית רבעונית: ₪110.38'
+        - en: 'Monthly compounding: ₪110.47'
+          he: 'ריבית חודשית: ₪110.47'
+        - en: 'Continuous compounding: ₪110.52'
+          he: 'ריבית רציפה: ₪110.52'
+      correct: 3
+      explanation:
+        en: More frequent compounding ⇒ higher effective rate. Continuous (e^0.1 ≈ 1.10517) is the limit as frequency → ∞.
+        he: >-
+          תדירות צבירה גבוהה יותר ⇒ ריבית אפקטיבית גבוהה יותר. רציפה (e^0.1 ≈ 1.10517) היא הגבול כשהתדירות שואפת
+          לאינסוף.

@@ -1,0 +1,38 @@
+id: m1-l3
+title: Distributions & the Normal
+duration: 10
+cards:
+  - type: intro
+    emoji: 🔔
+    title: The normal distribution
+    body: Symmetric, bell-shaped, defined by μ and σ. The CLT is why it shows up everywhere.
+  - type: concept
+    title: Empirical rule
+    bullets:
+      - ~68% of values within ±1σ of the mean
+      - ~95% within ±2σ
+      - ~99.7% within ±3σ
+    callout:
+      title: Z-score
+      body: z = (x − μ) / σ. Lets you compare across distributions and read off probabilities from a Z-table.
+  - type: interactive
+    widget: NormalDistViz
+    title: Shade probability regions
+  - type: concept
+    title: Central Limit Theorem
+    body: >-
+      Take any distribution with finite variance. Sample averages converge to a normal as n grows. This is why "average
+      return" is roughly normal even if daily returns are not.
+  - type: check
+    q:
+      type: mc
+      question: 'A return is N(8%, 15%). The 95% confidence range is approximately:'
+      choices:
+        - −7% to +23%
+        - −15% to +31%
+        - −22% to +38%
+        - 0% to +16%
+      correct: 1
+      explanation: >-
+        μ ± 2σ ⇒ 8% ± 30% ⇒ −22% to +38%. Closest with the listed choices: rounded slightly. The textbook answer uses
+        1.96σ ≈ −21.4 to +37.4. Choose closest given options.

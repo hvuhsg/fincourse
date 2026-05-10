@@ -1,0 +1,35 @@
+id: m6-l2
+title: Asset allocation — the biggest decision
+duration: 10
+cards:
+  - type: intro
+    emoji: 🥧
+    title: Allocation > selection
+    body: >-
+      Empirically, asset allocation explains the vast majority of portfolio return variance. Get this right; everything
+      else is fine-tuning.
+  - type: concept
+    title: Strategic vs. tactical
+    bullets:
+      - Strategic asset allocation (SAA) — long-run target weights based on the IPS
+      - Tactical asset allocation (TAA) — short-term tilts based on views
+      - Rebalancing — periodic return to SAA targets to control drift
+  - type: interactive
+    widget: AllocationBuilder
+    title: Build a sample allocation
+  - type: concept
+    title: Israeli context
+    body: >-
+      Typical Israeli retirement allocation: ~30% Israeli equities (TA-125), ~30% global equities, ~25% Israeli
+      government & corporate bonds (mix of Shahar/Galil), ~10% global bonds, ~5% alternatives. Adjust by age and IPS.
+  - type: check
+    q:
+      type: mc
+      question: 'A 70-year-old retiree wants steady income, low drawdown. Best allocation:'
+      choices:
+        - 90% equities, 10% bonds
+        - 60% equities, 40% bonds
+        - 30% equities, 60% bonds, 10% cash
+        - 100% real estate
+      correct: 2
+      explanation: Older, income-focused, low risk capacity ⇒ bond-heavy with some equity for growth + cash for liquidity.

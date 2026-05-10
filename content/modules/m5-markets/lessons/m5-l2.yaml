@@ -1,0 +1,34 @@
+id: m5-l2
+title: Equities & valuation
+duration: 10
+cards:
+  - type: intro
+    emoji: 📈
+    title: A stock is a claim on future cash flows
+    body: Just like a bond, but the cash flows are uncertain dividends and growth.
+  - type: concept
+    title: Gordon growth (DDM)
+    formula: P  =  D₁ / (r − g)
+    body: Where D₁ = next year's dividend, r = required return, g = perpetual growth. Sensitive to small changes in (r − g).
+    warn:
+      title: Trap
+      body: If g ≥ r the formula breaks. The model assumes growth is below the discount rate forever.
+  - type: concept
+    title: Multiples valuation
+    body: >-
+      P/E, EV/EBITDA, P/B — pick comparable peers, apply their multiple. Quick and dirty but useful for sanity checks
+      against DCF.
+  - type: concept
+    title: CAPM — the required return
+    formula: r  =  Rf  +  β · (Rm − Rf)
+    body: >-
+      Required return = risk-free + β times market risk premium. Higher β ⇒ higher required return ⇒ lower DCF value,
+      all else equal.
+  - type: numericPractice
+    title: Gordon practice
+    body: Stock pays D₁ = ₪3, expected to grow at g = 4% forever. Required return r = 10%. Fair value?
+    label: Fair value
+    answer: 50
+    tolerance: 0.5
+    hint: 3 / (0.10 − 0.04)
+    prefix: ₪

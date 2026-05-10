@@ -1,0 +1,45 @@
+id: m1-l2
+title: Probability & Bayes
+duration: 8
+cards:
+  - type: intro
+    emoji: 🎲
+    title: Probability basics
+    body: Conditional probability and Bayes' rule are the backbone of risk and decision under uncertainty.
+  - type: concept
+    title: Conditional probability
+    formula: P(A | B)  =  P(A ∩ B) / P(B)
+    body: The probability of A given B happened. If A and B are independent, P(A|B) = P(A).
+  - type: concept
+    title: Bayes' theorem
+    formula: P(A|B)  =  P(B|A) · P(A) / P(B)
+    callout:
+      title: Why this matters
+      body: >-
+        Updates beliefs given evidence. A 1% disease test with 99% accuracy still gives mostly false positives — Bayes
+        shows why.
+  - type: example
+    title: False positive paradox
+    problem: >-
+      1% of clients commit fraud. A test has 95% sensitivity (TP) and 95% specificity (TN). A test fires red. P(actual
+      fraud)?
+    steps:
+      - label: Set up
+        body: P(F)=0.01. P(+|F)=0.95. P(+|¬F)=0.05.
+      - label: Total positive
+        body: P(+) = 0.95×0.01 + 0.05×0.99 = 0.0095 + 0.0495 = 0.059.
+      - label: Bayes
+        body: P(F|+) = 0.0095 / 0.059 = 0.161.
+        formula: P(F|+) ≈ 16%
+    answer: ~16%
+  - type: check
+    q:
+      type: mc
+      question: If P(A) = 0.4 and P(B) = 0.5 and they are independent, P(A ∩ B) = ?
+      choices:
+        - '0.10'
+        - '0.20'
+        - '0.45'
+        - '0.90'
+      correct: 1
+      explanation: Independent ⇒ P(A∩B) = P(A)·P(B) = 0.4 × 0.5 = 0.20.

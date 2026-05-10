@@ -1,0 +1,123 @@
+questions:
+  - type: mc
+    question: >-
+      A licensed advisor receives a 1% trailing commission from a mutual fund she recommends. Under the Investment
+      Advice Law:
+    choices:
+      - Permitted as long as disclosed
+      - Permitted with no disclosure required
+      - Not permitted — advisors cannot have affiliations or receive product-tied compensation
+      - Permitted only for clients above ₪1M
+    correct: 2
+    explanation: Advisors (יועץ) must be independent. Receiving product-tied comp would make her a marketer (משווק).
+  - type: mc
+    question: >-
+      A client tells you nothing about her finances. You give her a stock recommendation anyway. What duty have you
+      breached?
+    choices:
+      - Confidentiality
+      - Suitability and KYC
+      - Prospectus rules
+      - Anti-money-laundering
+    correct: 1
+    explanation: You must collect client profile (KYC) and ensure suitability before advising.
+  - type: mc
+    question: >-
+      Your client casually mentions she heard from a friend that Company X is about to be acquired. She asks: "Should I
+      buy?" Best response:
+    choices:
+      - Sure, the rumor is probably true
+      - I cannot trade or advise on material non-public information; if she has MNPI, neither of us can act on it
+      - Buy a small position so it's not noticeable
+      - Sell short the acquirer
+    correct: 1
+    explanation: Acting on MNPI is insider trading. Advisor must refuse, document, and consider whether ISA reporting is needed.
+  - type: mc
+    question: >-
+      A start-up offers shares to 30 individuals plus 4 institutional ("qualified") investors. Does this trigger
+      prospectus rules?
+    choices:
+      - Yes — above 33 investors
+      - No — qualified investors don't count toward the 35; under threshold
+      - Yes — any offering to >25 needs a prospectus
+      - Only if the company is listed
+    correct: 1
+    explanation: Qualified investors are excluded from the 35-investor count. 30 ≤ 35 ⇒ private placement exempt.
+  - type: mc
+    question: 'Maximum prison sentence under Israeli securities law for insider trading is approximately:'
+    choices:
+      - 6 months
+      - 1 year
+      - 5 years
+      - 20 years
+    correct: 2
+    explanation: Up to 5 years prison plus heavy fines under Section 52 of the Securities Law.
+  - type: mc
+    question: A marketer recommends his bank's in-house fund without disclosing he is a bank employee. Violation of which duty?
+    choices:
+      - Confidentiality
+      - Disclosure of affiliation
+      - Diligence
+      - Insider trading rules
+    correct: 1
+    explanation: Marketers MUST disclose affiliation to the client at the start of the engagement.
+  - type: mc
+    question: 'Client records (KYC, advice notes) must be kept for at least:'
+    choices:
+      - 1 year
+      - 3 years
+      - 7 years
+      - Indefinitely
+    correct: 2
+    explanation: The retention period is 7 years from the end of the year the document was created.
+  - type: mc
+    question: >-
+      You realize a recommendation you gave 6 months ago was based on a flawed assumption. The client has lost money.
+      Best action now:
+    choices:
+      - Say nothing — the client hasn't asked
+      - Promptly inform the client, explain the error, and review with them whether to adjust
+      - Buy more of the same to "average down"
+      - Resign and switch firms
+    correct: 1
+    explanation: Loyalty and disclosure require prompt notification. Concealment would compound the breach.
+  - type: mc
+    question: Which of the following is a "qualified investor" under Israeli law (typical threshold)?
+    choices:
+      - Anyone with > ₪100,000 in savings
+      - Insurance companies, banks, pension funds, and individuals meeting wealth/income tests
+      - Foreign investors only
+      - Any individual over 60
+    correct: 1
+    explanation: >-
+      Defined institutional categories plus individuals meeting financial-asset and income tests in the First Schedule
+      of the Securities Law.
+  - type: mc
+    question: 'An advisor uses client information (an upcoming pension transfer) to time her own personal trades. This is:'
+    choices:
+      - OK if she also tells the client
+      - Front running — a breach of loyalty and confidentiality
+      - Standard market practice
+      - A regulated activity allowed under the Marketer license
+    correct: 1
+    explanation: Front running breaches the duties of loyalty and confidentiality and may also breach market-abuse provisions.
+  - type: mc
+    question: 'The ISA can do all of the following EXCEPT:'
+    choices:
+      - Impose administrative monetary fines
+      - Suspend or revoke a license
+      - Imprison an offender directly without a court
+      - Refer cases for criminal prosecution
+    correct: 2
+    explanation: Imprisonment requires a court conviction. ISA can investigate, fine, refer — but not jail directly.
+  - type: mc
+    question: >-
+      A client signs a discretionary management agreement, then later sues claiming a trade was "unauthorized." Best
+      practice the manager should have followed:
+    choices:
+      - Verbal authorization is enough
+      - Documented written mandate, defined investment policy, and trade records
+      - Trades only on Sundays
+      - No documentation needed under discretionary mandates
+    correct: 1
+    explanation: Discretionary mandate must be in writing with a defined investment policy. Trade records protect both sides.

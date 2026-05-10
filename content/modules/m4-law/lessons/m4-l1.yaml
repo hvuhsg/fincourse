@@ -1,0 +1,43 @@
+id: m4-l1
+title: The legal framework
+duration: 8
+cards:
+  - type: intro
+    emoji: ⚖️
+    title: Three laws govern your work
+    body: You operate inside a layered legal regime. Know which law applies to which question on the exam.
+  - type: table
+    title: The three pillars
+    headers:
+      - Law
+      - Year
+      - Scope
+    rows:
+      - - Securities Law
+        - '1968'
+        - Public offerings, prospectus, ISA powers, insider trading
+      - - Joint Investment Trust Law
+        - '1994'
+        - Mutual funds and ETFs
+      - - Investment Advice Law
+        - '1995'
+        - Advisors, marketers, portfolio managers — YOUR LAW
+  - type: concept
+    title: Three regulated roles
+    bullets:
+      - יועץ השקעות (Investment Advisor) — independent advice, no conflicts
+      - משווק השקעות (Investment Marketer) — advice tied to a financial institution; must disclose
+      - מנהל תיקים (Portfolio Manager) — discretionary management of client funds
+    callout:
+      title: Critical distinction
+      body: >-
+        An advisor cannot have an "affiliation" (זיקה) to financial products. A marketer can — but must disclose it
+        openly to every client.
+  - type: concept
+    title: The ISA — your regulator
+    body: >-
+      The Israel Securities Authority licenses advisors, supervises markets, and enforces. It can: investigate, summon,
+      fine, suspend or revoke licenses, and refer for criminal prosecution.
+    warn:
+      title: Powers
+      body: ISA inspectors have search-and-seizure powers under court order. Lying to ISA = criminal offense.

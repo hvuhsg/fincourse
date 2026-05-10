@@ -1,0 +1,178 @@
+id: m0-l7
+title:
+  en: Real vs nominal — what inflation does
+  he: ריאלי מול נומינלי — מה האינפלציה עושה
+duration: 8
+cards:
+  - type: intro
+    emoji: 🧊
+    title:
+      en: A shekel today ≠ a shekel in 20 years
+      he: שקל היום ≠ שקל בעוד 20 שנה
+    body:
+      en: >-
+        Even if your bank pays interest, the prices of bread, rent, and gasoline keep rising. The interest rate the bank
+        quotes is "nominal" — the rate that actually adds to your purchasing power is "real". Knowing the difference is
+        half of advising clients on long-horizon goals.
+      he: >-
+        גם אם הבנק משלם ריבית, מחירי הלחם, השכירות והדלק ממשיכים לעלות. הריבית שהבנק מצטט היא "נומינלית" — הריבית שבאמת
+        מוסיפה לכוח הקנייה היא "ריאלית". לדעת את ההבדל זה חצי מייעוץ ללקוחות לטווח ארוך.
+  - type: concept
+    eyebrow:
+      en: Term — inflation
+      he: מושג — אינפלציה
+    title:
+      en: 'Inflation (π): how much prices rise'
+      he: 'אינפלציה (π): כמה המחירים עולים'
+    body:
+      en: >-
+        In Israel, inflation is measured by the Consumer Price Index (מדד המחירים לצרכן, "the מדד") published monthly by
+        the CBS. The Bank of Israel targets 1–3% per year. Anything above ~3% sustained gets the BoI raising rates;
+        below 1% sustained, they cut.
+      he: >-
+        בישראל, האינפלציה נמדדת על ידי מדד המחירים לצרכן ("המדד") המתפרסם חודשית על ידי הלמ"ס. בנק ישראל מכוון ל-1–3%
+        בשנה. כל דבר מעל ~3% באופן עקבי מביא את בנק ישראל להעלות ריבית; מתחת ל-1% עקבי, הוא מוריד.
+    callout:
+      title:
+        en: Why this matters for advice
+        he: למה זה משנה לייעוץ
+      body:
+        en: >-
+          A "guaranteed 3% deposit" sounds safe — but if inflation runs at 4%, the saver loses 1% of purchasing power
+          per year. They are slowly going broke in slow motion. This is a real failure mode for risk-averse retirees.
+        he: >-
+          פיקדון "מובטח של 3%" נשמע בטוח — אבל אם האינפלציה רצה ב-4%, החוסך מאבד 1% מכוח הקנייה בשנה. הם מתרוששים
+          באיטיות. זהו כשל אמיתי אצל פנסיונרים שונאי סיכון.
+  - type: concept
+    eyebrow:
+      en: Term — nominal rate
+      he: מושג — ריבית נומינלית
+    title:
+      en: 'Nominal rate: the headline number'
+      he: 'ריבית נומינלית: המספר הכותרתי'
+    body:
+      en: >-
+        The interest rate banks advertise. It does not adjust for inflation. When you see "7% on a deposit", that is
+        nominal unless explicitly stated otherwise.
+      he: >-
+        הריבית שהבנקים מפרסמים. היא לא מתאימה לאינפלציה. כשרואים "7% על פיקדון", זוהי ריבית נומינלית אלא אם נאמר אחרת
+        במפורש.
+  - type: concept
+    eyebrow:
+      en: Term — real rate
+      he: מושג — ריבית ריאלית
+    title:
+      en: 'Real rate: what your purchasing power actually earns'
+      he: 'ריבית ריאלית: מה כוח הקנייה שלכם באמת מרוויח'
+    body:
+      en: 'The real rate strips out inflation. The exact relationship — known as the Fisher equation — is:'
+      he: 'הריבית הריאלית מנכה את האינפלציה. הקשר המדויק — הידוע כמשוואת פישר — הוא:'
+    formula: (1 + r_real)  =  (1 + r_nom) / (1 + π)
+    gold:
+      title:
+        en: The pocket approximation
+        he: הקירוב הכיסי
+      body:
+        en: >-
+          r_real ≈ r_nom − π, accurate to within a fraction of a point at low inflation. The exam rewards using the
+          exact formula in tight situations and the approximation when you need speed.
+        he: >-
+          r_real ≈ r_nom − π, מדויק עד שבריר אחוז באינפלציה נמוכה. המבחן מתגמל שימוש בנוסחה המדויקת במצבים צמודים
+          ובקירוב כשצריך מהירות.
+  - type: interactive
+    widget: InflationCalc
+    title:
+      en: See nominal vs real over time
+      he: ראו נומינלי מול ריאלי לאורך זמן
+  - type: example
+    title:
+      en: 'Story: David''s bank deposit'
+      he: 'סיפור: הפיקדון של דוד'
+    problem:
+      en: >-
+        David puts ₪100,000 in a 1-year deposit at 4% nominal. Over the same year, inflation runs 5%. Did David's
+        purchasing power grow or shrink, and by how much?
+      he: >-
+        דוד מפקיד ₪100,000 בפיקדון לשנה ב-4% נומינלי. באותה שנה, האינפלציה רצה ב-5%. האם כוח הקנייה של דוד גדל או
+        הצטמצם, ובכמה?
+    steps:
+      - label:
+          en: Nominal end
+          he: סוף נומינלי
+        body:
+          en: After 1 year, David has 100,000 × 1.04 = ₪104,000 nominal.
+          he: אחרי שנה, לדוד יש 100,000 × 1.04 = ₪104,000 נומינלית.
+      - label:
+          en: Adjust for inflation
+          he: התאמה לאינפלציה
+        body:
+          en: A basket that cost ₪100,000 last year now costs ₪105,000.
+          he: סל שעלה ₪100,000 בשנה שעברה עולה כעת ₪105,000.
+        formula: Real value of David's ₪104,000 = 104,000 / 1.05 ≈ ₪99,048
+      - label:
+          en: Fisher real rate
+          he: ריבית ריאלית לפי פישר
+        body:
+          en: '(1 + r_real) = 1.04 / 1.05 ⇒ r_real ≈ −0.95%. The pocket version: 4% − 5% = −1%, very close.'
+          he: '(1 + r_real) = 1.04 / 1.05 ⇒ r_real ≈ −0.95%. הקירוב הכיסי: 4% − 5% = −1%, מאוד קרוב.'
+      - label:
+          en: Conclusion
+          he: מסקנה
+        body:
+          en: >-
+            David lost about 1% of purchasing power despite earning 4% interest. The deposit was nominally positive,
+            really negative.
+          he: דוד איבד כ-1% מכוח הקנייה למרות שהרוויח 4% ריבית. הפיקדון היה חיובי נומינלית, שלילי ריאלית.
+    answer:
+      en: Real rate ≈ −0.95% — purchasing power shrank by ~₪952
+      he: ריבית ריאלית ≈ −0.95% — כוח הקנייה הצטמצם בכ-₪952
+  - type: concept
+    eyebrow:
+      en: Israeli context
+      he: הקשר ישראלי
+    title:
+      en: Galil & Shahar — index-linked vs not
+      he: גליל ושחר — צמודי מדד מול לא צמודים
+    body:
+      en: >-
+        Israel uses two main types of government bonds. *Galil* (גליל) bonds are linked to the מדד — their principal and
+        coupons adjust with inflation, so the rate is *real*. *Shahar* (שחר) bonds are nominal — fixed coupon, no
+        inflation adjustment.
+      he: >-
+        בישראל יש שני סוגים עיקריים של אג״ח ממשלתיות. אג״ח גליל צמודות למדד — הקרן והקופונים מתואמים לאינפלציה, אז
+        הריבית היא ריאלית. אג״ח שחר נומינליות — קופון קבוע, ללא התאמה לאינפלציה.
+    callout:
+      title:
+        en: When to recommend which
+        he: מתי להמליץ על מה
+      body:
+        en: >-
+          For long-horizon savers worried about inflation (retirees, pension funds), Galil offers protection. For
+          investors who think inflation will undershoot expectations, Shahar pays better. The yield gap between the two
+          is the market's implicit inflation forecast.
+        he: >-
+          לחוסכים לטווח ארוך החוששים מאינפלציה (פנסיונרים, קרנות פנסיה), גליל מציעה הגנה. למשקיעים שחושבים שהאינפלציה
+          תהיה נמוכה מהצפוי, שחר משלמת טוב יותר. פער התשואה בין השתיים הוא תחזית האינפלציה המגולמת בשוק.
+  - type: check
+    q:
+      type: mc
+      question:
+        en: 'Your client earns 6% nominal on a deposit. Inflation runs 4%. The exact Fisher real rate is closest to:'
+        he: 'הלקוח שלכם מרוויח 6% נומינלי על פיקדון. האינפלציה 4%. ריבית פישר הריאלית המדויקת הקרובה ביותר היא:'
+      choices:
+        - en: 1.92%
+          he: 1.92%
+        - en: 2.00%
+          he: 2.00%
+        - en: 2.10%
+          he: 2.10%
+        - en: 6.00%
+          he: 6.00%
+      correct: 0
+      explanation:
+        en: >-
+          (1.06 / 1.04) − 1 = 0.01923 = 1.92%. The pocket version (6 − 4 = 2%) is close but slightly high. On the exam,
+          use Fisher when precision matters.
+        he: >-
+          (1.06 / 1.04) − 1 = 0.01923 = 1.92%. הקירוב הכיסי (6 − 4 = 2%) קרוב אבל גבוה במעט. במבחן, השתמשו בפישר כשהדיוק
+          חשוב.

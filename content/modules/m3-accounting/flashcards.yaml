@@ -1,0 +1,20 @@
+- front: A = L + E
+  back: 'Accounting equation: Assets = Liabilities + Equity. Always balances.'
+- front: Net income vs. CFO
+  back: NI uses accruals (incl. depreciation, AR). CFO is actual cash from operations. Reconcile via indirect method.
+- front: EBITDA
+  back: Earnings Before Interest, Tax, Depreciation, Amortization. Proxy for operating cash flow.
+- front: ROE
+  back: Return on Equity = Net Income / Equity. The bottom-line return to shareholders.
+- front: Current ratio
+  back: Current Assets / Current Liabilities. > 1 means short-term assets cover short-term debts.
+- front: Goodwill
+  back: Intangible asset = price paid for acquisition − fair value of net identifiable assets.
+- front: Deferred revenue
+  back: Liability — cash received but service not yet delivered. Becomes revenue when earned.
+- front: Accrued expense
+  back: Liability — expense incurred but not yet paid (e.g., wages owed at month-end).
+- front: DuPont
+  back: ROE = Margin × Turnover × Leverage. Decomposition of return on equity into drivers.
+- front: IFRS vs. GAAP
+  back: 'IFRS: principles-based, used in Israel & EU. US GAAP: rules-based.'

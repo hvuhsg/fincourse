@@ -1,0 +1,53 @@
+id: m5-l3
+title: Derivatives — forwards & options
+duration: 12
+cards:
+  - type: intro
+    emoji: 🪝
+    title: Derivatives derive value from an underlying.
+    body: Forwards lock in future prices; options give the right but not obligation. Both are zero-sum.
+  - type: concept
+    title: Forward price (no-arbitrage)
+    formula: F  =  S × (1 + r)ᵗ
+    body: If F > S(1+r)^t you can borrow, buy spot, sell forward, lock in profit. Arbitrage forces equality.
+  - type: concept
+    title: Anatomy of an option
+    bullets:
+      - 'Call: right to BUY at strike K'
+      - 'Put: right to SELL at strike K'
+      - 'Premium: what you pay upfront'
+      - 'Expiry: when the right ends'
+      - 'Underlying: stock, index, FX'
+  - type: interactive
+    widget: OptionPayoff
+    title: Option payoff explorer
+  - type: concept
+    title: Put-call parity
+    formula: C  −  P  =  S  −  K · e⁻ʳᵗ
+    body: >-
+      Long call + cash = long put + stock. Violations mean arbitrage. Lets you derive a put price from a call (and vice
+      versa).
+  - type: concept
+    title: The Greeks (sensitivities)
+    bullets:
+      - 'Δ (delta): ∂Price/∂S — how much option moves per unit stock move'
+      - 'Γ (gamma): ∂Δ/∂S — convexity of delta'
+      - 'V (vega): ∂Price/∂σ — sensitivity to volatility'
+      - 'Θ (theta): time decay — options lose value as expiry approaches'
+      - 'ρ (rho): sensitivity to interest rates'
+    callout:
+      title: Most-tested
+      body: >-
+        Delta and Vega come up most often. Long calls have positive Δ, positive V; long puts have negative Δ, positive
+        V.
+  - type: check
+    q:
+      type: mc
+      question: 'You hold a call with strike ₪50; stock is at ₪55. The intrinsic value is:'
+      choices:
+        - ₪0
+        - ₪5
+        - ₪50
+        - ₪55
+      correct: 1
+      explanation: Intrinsic = max(S − K, 0) = max(55 − 50, 0) = ₪5. (Option price ≥ intrinsic; difference is time value.)

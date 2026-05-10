@@ -1,0 +1,70 @@
+id: m3-l4
+title: Financial ratios — the analyst toolkit
+duration: 10
+cards:
+  - type: intro
+    emoji: 🧮
+    title: Ratios = comparable shorthand
+    body: Companies vary in size; ratios let you compare across firms and time.
+  - type: table
+    title: The ratios you must know
+    headers:
+      - Category
+      - Ratio
+      - Formula
+    rows:
+      - - Liquidity
+        - Current
+        - Current Assets / Current Liabilities
+      - - Liquidity
+        - Quick (acid)
+        - (Cash + AR + ST securities) / Current Liab.
+      - - Leverage
+        - Debt / Equity
+        - Total Debt / Total Equity
+      - - Leverage
+        - Interest Coverage
+        - EBIT / Interest Expense
+      - - Profitability
+        - ROA
+        - Net Income / Total Assets
+      - - Profitability
+        - ROE
+        - Net Income / Equity
+      - - Profitability
+        - Gross margin
+        - Gross Profit / Revenue
+      - - Efficiency
+        - Inventory turnover
+        - COGS / Inventory
+      - - Efficiency
+        - DSO
+        - (AR / Revenue) × 365
+      - - Valuation
+        - P/E
+        - Price / EPS
+      - - Valuation
+        - EV/EBITDA
+        - Enterprise Value / EBITDA
+  - type: concept
+    title: DuPont decomposition
+    formula: ROE  =  (NI/Rev) × (Rev/Assets) × (Assets/Equity)
+    body: ROE = Margin × Asset turnover × Leverage. Tells you whether ROE comes from operations, efficiency, or debt.
+  - type: numericPractice
+    title: Quick ratio
+    body: Cash 50, AR 30, Inventory 40, Current Liabilities 60. What's the quick ratio?
+    label: Quick ratio
+    answer: 1.33
+    tolerance: 0.02
+    hint: (50 + 30) / 60
+  - type: check
+    q:
+      type: mc
+      question: 'A company has Debt/Equity = 3.0. This means:'
+      choices:
+        - 30% debt, 70% equity
+        - 3x more debt than equity — high leverage, higher financial risk
+        - It's in default
+        - Has positive cash flow
+      correct: 1
+      explanation: D/E of 3 means three times as much debt as equity. Magnifies returns and risk.

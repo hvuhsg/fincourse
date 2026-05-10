@@ -1,0 +1,41 @@
+id: m2-l1
+title: Supply, demand & equilibrium
+duration: 8
+cards:
+  - type: intro
+    emoji: 📉
+    title: Markets clear at the price where supply meets demand.
+    body: Most of price theory is one diagram with two lines. Get fluent in shifting them.
+  - type: concept
+    title: 'Demand: P = a − bQ'
+    body: >-
+      Slopes down: lower price ⇒ more quantity demanded. Shifts right with higher income (normal goods), more buyers,
+      complementary good cheaper.
+  - type: concept
+    title: 'Supply: P = c + dQ'
+    body: >-
+      Slopes up: higher price ⇒ more quantity supplied. Shifts right when input costs fall, technology improves, or
+      producers enter.
+  - type: interactive
+    widget: SupplyDemand
+    title: Try shifting the curves
+  - type: concept
+    title: Elasticity
+    formula: ε  =  %ΔQ / %ΔP
+    body: >-
+      Elastic (|ε|>1): quantity responds a lot to price. Inelastic (|ε|<1): not much. Cigarettes are inelastic;
+      restaurant meals are elastic.
+    callout:
+      title: Tax incidence
+      body: A tax falls more heavily on the inelastic side of the market — they can't walk away.
+  - type: check
+    q:
+      type: mc
+      question: A surge in tomato supply (good harvest) does what to equilibrium?
+      choices:
+        - P↑, Q↑
+        - P↑, Q↓
+        - P↓, Q↑
+        - P↓, Q↓
+      correct: 2
+      explanation: Supply shifts right ⇒ P falls and Q rises along the demand curve.

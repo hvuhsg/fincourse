@@ -1,0 +1,9 @@
+id: m1
+short: '1'
+title: Statistics & Finance
+color: '#2f7fb8'
+hours: 80
+examLabel: ISA Stats & Finance — 20 MC
+description: >-
+  Descriptive stats, probability, distributions, sampling, hypothesis testing, regression — plus the finance-side
+  fundamentals: TVM, bond pricing basics, risk measures.

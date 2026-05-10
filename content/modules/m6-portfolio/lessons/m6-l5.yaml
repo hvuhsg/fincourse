@@ -1,0 +1,41 @@
+id: m6-l5
+title: Behavioral finance & client management
+duration: 6
+cards:
+  - type: intro
+    emoji: 🧠
+    title: Clients are not rational utility maximizers.
+    body: You'll spend more time managing emotions than spreadsheets. Know the biases.
+  - type: table
+    title: Top biases to watch for
+    headers:
+      - Bias
+      - What it looks like
+      - Counter
+    rows:
+      - - Loss aversion
+        - Selling winners, holding losers (disposition effect)
+        - Pre-commit rules; tax-loss harvest
+      - - Recency bias
+        - Chasing last year's top fund
+        - Show 10-year returns; benchmark vs. peers
+      - - Overconfidence
+        - Concentrated stock picks, frequent trading
+        - Track record review; trade journal
+      - - Home bias
+        - Over-allocated to Israeli stocks
+        - Quantify global opportunity set
+      - - Anchoring
+        - Stuck on purchase price
+        - Decision framework based on fundamentals, not entry price
+      - - Confirmation
+        - Only reading bullish news on holdings
+        - Devil's-advocate review
+  - type: concept
+    title: When markets crash
+    body: >-
+      Pre-commit a written response plan. The IPS is your tool. Schedule a calm conversation; don't make permanent
+      decisions in panic mode.
+    callout:
+      title: Pro tip
+      body: In a crash, your value is mostly behavioral coaching, not security selection.

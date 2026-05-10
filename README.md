@@ -47,6 +47,16 @@ Visit `http://localhost:5173`.
 ## Layout
 
 ```
+content/                      # All course content (YAML — translator-friendly)
+├── exam.yaml
+└── modules/
+    ├── m0-foundations/
+    │   ├── module.yaml       # Module metadata
+    │   ├── lessons/          # One file per lesson
+    │   ├── flashcards.yaml
+    │   └── quiz.yaml
+    └── m1-stats/ … m6-portfolio/
+
 src/
 ├── app.css                   # Tailwind v4 + course design system
 ├── app.d.ts                  # Platform.env.DB type
@@ -54,8 +64,9 @@ src/
 ├── hooks.server.ts           # Anonymous user cookie middleware
 ├── lib/
 │   ├── components/           # Svelte UI (cards, quiz, flashcards, topbar)
-│   │   └── cards/            # Lesson card variants
-│   ├── data/                 # Course content (m0..m6, exam) + types
+│   │   └── cards/            # Lesson card variants (incl. interactive FormulaCard)
+│   ├── content/              # YAML loader + zod schema (build-time bundling)
+│   ├── data/                 # Type definitions + thin re-export
 │   ├── grade.ts              # Question grading
 │   ├── progress.svelte.ts    # Client-side mutation helpers (call API + invalidate)
 │   ├── server/db/queries.ts  # D1 queries
@@ -71,6 +82,17 @@ src/
         ├── progress/+server.ts          # POST: lesson | quiz | exam
         └── stats/+server.ts             # GET: exam attempt history
 ```
+
+## Authoring content
+
+Course content lives in `content/` as YAML — no code changes needed to add lessons.
+
+- **Add a lesson** → drop `content/modules/<slug>/lessons/<id>.yaml`. Filenames sort numerically.
+- **Translate** → edit the `he:` field next to its `en:` sibling on any localized string.
+- **Add a module** → create `content/modules/<new-slug>/` with `module.yaml` + `lessons/`. The loader picks it up automatically.
+- **Custom widgets** stay in `src/lib/widgets/` (TS/Svelte) — referenced from a YAML `interactive` card by string id (`widget: TVMCalculator`).
+
+Schema validation runs at build time via `src/lib/content/schema.ts` (zod) — typos fail the build instead of breaking lessons silently.
 
 ## Database schema
 

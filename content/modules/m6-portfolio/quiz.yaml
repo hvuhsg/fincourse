@@ -1,0 +1,91 @@
+questions:
+  - type: mc
+    question: 'A 30-year-old client with stable income and 30-year horizon. Most appropriate strategic allocation:'
+    choices:
+      - 10% equity, 90% bonds
+      - 40% equity, 60% bonds
+      - 70–90% equity, rest bonds/cash
+      - 100% cash until retirement
+    correct: 2
+    explanation: 'Long horizon + capacity ⇒ heavy equity tilt. Common rule: equity % ≈ 110 − age.'
+  - type: mc
+    question: 'Portfolio drops 40%. To return to the high-water mark, the required gain is:'
+    choices:
+      - 40%
+      - 50%
+      - 67%
+      - 80%
+    correct: 2
+    explanation: 1/(1 − 0.4) − 1 = 0.667 = 66.7%.
+  - type: mc
+    question: 'A client says: "Everyone''s in tech, so I want 80% in NASDAQ." This is an example of:'
+    choices:
+      - Solid diversification
+      - Recency / herding bias
+      - Risk parity
+      - Tactical asset allocation
+    correct: 1
+    explanation: Chasing last cycle's winners is recency / herding — to be challenged not enabled.
+  - type: mc
+    question: 'Information ratio measures:'
+    choices:
+      - Total-risk-adjusted return
+      - 'Skill: active return per unit of tracking error'
+      - Yield over inflation
+      - Coverage of fixed charges
+    correct: 1
+    explanation: IR = active return / TE. Higher = more consistent skill.
+  - type: mc
+    question: 95% 1-day VaR = ₪50,000. Which statement is correct?
+    choices:
+      - Maximum loss is ₪50,000
+      - On 5% of days, expected loss is exactly ₪50,000
+      - 95% of days, loss will be less than ₪50,000; on 5% of days it can be much worse
+      - Average daily loss is ₪50,000
+    correct: 2
+    explanation: VaR is a quantile, not a maximum. The expected size of those bad 5% days is CVaR.
+  - type: mc
+    question: 'A client''s IPS specifies 60/40 equities/bonds. Equities have rallied; portfolio is now 75/25. Best action:'
+    choices:
+      - Hold — momentum is on the equity side
+      - Rebalance back toward 60/40
+      - Increase equities to 90%
+      - Sell everything to cash
+    correct: 1
+    explanation: Rebalancing to SAA enforces sell-high/buy-low and keeps risk on target.
+  - type: mc
+    question: 'Brinson attribution: allocation effect is positive but selection effect is negative. Interpretation:'
+    choices:
+      - Manager picked good stocks but timed sectors poorly
+      - Manager allocated well to right sectors but picked underperforming stocks within them
+      - Both portfolio and benchmark beat market
+      - Tracking error is zero
+    correct: 1
+    explanation: Positive allocation = right sectors. Negative selection = wrong individual securities within them.
+  - type: mc
+    question: 'A young client receives a ₪5M concentrated position in their employer''s stock. Most important risk to address:'
+    choices:
+      - Inflation risk
+      - Concentration & idiosyncratic risk — unsystematic risk dominates portfolio
+      - Currency risk
+      - Interest rate risk
+    correct: 1
+    explanation: Concentration ⇒ idiosyncratic risk dominates. Recommend diversification (taxes & lockups permitting).
+  - type: mc
+    question: 'A "Galil" inclusion in the bond sleeve mostly hedges:'
+    choices:
+      - Default risk
+      - Currency risk
+      - Inflation risk
+      - Interest rate risk
+    correct: 2
+    explanation: Galil principal & coupons are CPI-linked ⇒ direct inflation hedge.
+  - type: mc
+    question: 'Tracking error is best described as:'
+    choices:
+      - Standard deviation of portfolio return − benchmark return
+      - Average return
+      - Beta of the portfolio
+      - Correlation with benchmark
+    correct: 0
+    explanation: TE = σ(active returns). Low TE = closet indexer; high TE = aggressive active.

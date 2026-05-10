@@ -1,0 +1,42 @@
+id: m4-l3
+title: Conflicts of interest & insider trading
+duration: 10
+cards:
+  - type: intro
+    emoji: 🚫
+    title: The two killers
+    body: Conflicts of interest and insider trading end careers (and start prison sentences).
+  - type: concept
+    title: Conflict of interest types
+    bullets:
+      - Receiving payment from product issuers (commissions, retrocessions)
+      - Recommending your own firm's products (marketer must disclose)
+      - Personal trading ahead of client trades ("front running")
+      - Family/spousal positions in recommended securities
+    callout:
+      title: Rule of thumb
+      body: If you'd be embarrassed for your client to know, you have a conflict.
+  - type: concept
+    title: Insider trading — Section 52
+    body: >-
+      Trading on material non-public information (MNPI) about a public company is a criminal offense under the
+      Securities Law.
+    formula: 'Penalty: up to 5 years prison + heavy fines + license revocation'
+    warn:
+      title: Tipping
+      body: Passing MNPI to someone else who trades on it = also illegal. The tipper is liable.
+  - type: example
+    title: 'Scenario: a friend at a tech firm'
+    problem: >-
+      Your golf buddy mentions, casually, that his employer (publicly traded) is about to announce a huge contract loss.
+      The stock has not moved. What do you do?
+    steps:
+      - label: Identify
+        body: This is material non-public information. Trading on it = insider trading.
+      - label: Don't trade
+        body: Don't buy puts, don't short, don't advise clients to sell.
+      - label: Don't tip
+        body: Don't pass it on. Tipping is also a crime.
+      - label: Document
+        body: Note the conversation date and source. If pressed, you can show you didn't act.
+    answer: Sit on your hands. Wait until the news is public.

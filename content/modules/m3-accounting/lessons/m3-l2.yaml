@@ -1,0 +1,46 @@
+id: m3-l2
+title: The three statements
+duration: 10
+cards:
+  - type: intro
+    emoji: 📑
+    title: Three statements, one story
+    body: >-
+      Balance sheet = snapshot. Income statement = video of profitability. Cash flow = video of cash. Together they tell
+      the full story.
+  - type: interactive
+    widget: StatementAnatomy
+    title: Anatomy of a balance sheet — click to explore
+  - type: concept
+    title: Income statement structure
+    bullets:
+      - Revenue (top line)
+      - − Cost of goods sold = Gross profit
+      - − Operating expenses = Operating income (EBIT)
+      - − Interest = Pre-tax income
+      - − Tax = Net income (bottom line)
+    callout:
+      title: EBIT vs. EBITDA
+      body: EBITDA adds back depreciation & amortization. Useful for comparing across capital-intensive firms.
+  - type: concept
+    title: 'Cash flow statement: 3 sections'
+    bullets:
+      - 'CFO — operating: cash from running the business'
+      - 'CFI — investing: capex, acquisitions, disposals'
+      - 'CFF — financing: debt issued/repaid, dividends, share buybacks'
+  - type: concept
+    title: How they link
+    body: >-
+      Net income (IS) → Retained earnings (BS, Equity). Net income → starting point of CFO (indirect method). Cash (BS)
+      ties to ending cash on CFS. The three are inseparable.
+  - type: check
+    q:
+      type: mc
+      question: 'Depreciation expense is in the income statement but is not a cash outflow. On the indirect-method CFS:'
+      choices:
+        - It is subtracted from net income
+        - It is added back to net income in CFO
+        - It appears in CFI
+        - It is ignored entirely
+      correct: 1
+      explanation: Depreciation reduces NI but is non-cash. Add it back when reconciling NI → CFO.

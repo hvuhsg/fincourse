@@ -1,0 +1,75 @@
+questions:
+  - type: mc
+    question: A firm collects ₪500 cash for services to be performed next quarter. What entry today?
+    choices:
+      - Revenue +500, Cash +500
+      - Cash +500, Deferred Revenue +500
+      - AR +500, Revenue +500
+      - Cash +500, Equity +500
+    correct: 1
+    explanation: Cash received but not earned ⇒ liability (deferred revenue). Becomes revenue when service is delivered.
+  - type: mc
+    question: Net Income = 100, Depreciation = 30, ΔAR = +20, ΔInventory = −10. CFO ≈
+    choices:
+      - '80'
+      - '100'
+      - '120'
+      - '140'
+    correct: 2
+    explanation: NI 100 + Dep 30 − ΔAR 20 + (−ΔInv 10 ⇒ +10) = 120.
+  - type: numeric
+    question: 'Net Income 60, Equity 400, Assets 1000. ROA (in %) is:'
+    answer: 6
+    tolerance: 0.05
+    suffix: '%'
+    explanation: ROA = NI / Assets = 60 / 1000 = 6%.
+  - type: mc
+    question: 'Company A has higher ROE than B but identical operations. The most likely cause is:'
+    choices:
+      - Higher gross margin
+      - Higher asset turnover
+      - Higher leverage (more debt)
+      - Lower depreciation
+    correct: 2
+    explanation: 'DuPont: ROE = Margin × Turnover × Leverage. Same ops ⇒ leverage is the differentiator.'
+  - type: mc
+    question: 'Goodwill on the balance sheet arises from:'
+    choices:
+      - Internally developed brands
+      - Annual depreciation reversals
+      - Premium paid in an acquisition above fair value of net assets
+      - Goodwill is not allowed under IFRS
+    correct: 2
+    explanation: Goodwill is recognized only on acquisition. IFRS tests it for impairment annually rather than amortizing.
+  - type: mc
+    question: 'Quick ratio differs from current ratio because:'
+    choices:
+      - It excludes cash
+      - It excludes inventory and prepaid items
+      - It only uses AR
+      - It uses LT liabilities
+    correct: 1
+    explanation: Quick ratio = (Current Assets − Inventory − Prepaid) / Current Liabilities. Stricter test of liquidity.
+  - type: mc
+    question: 'Issuing new shares for cash impacts:'
+    choices:
+      - Income statement (revenue ↑)
+      - CFO (operating)
+      - CFF (financing); cash ↑, equity ↑
+      - Only retained earnings
+    correct: 2
+    explanation: Equity issuance is a financing cash inflow. No effect on income statement; equity increases (paid-in capital).
+  - type: numeric
+    question: EBIT 200, Interest 50. Interest coverage ratio?
+    answer: 4
+    tolerance: 0.05
+    explanation: Coverage = 200 / 50 = 4×. Higher = safer.
+  - type: mc
+    question: 'The matching principle requires:'
+    choices:
+      - Cash and accrual to match
+      - Expenses recognized in the same period as the revenues they generate
+      - Assets equal liabilities
+      - Inventory equal sales
+    correct: 1
+    explanation: Match expenses to the revenues they helped produce — the basis of accrual accounting.

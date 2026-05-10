@@ -1,0 +1,207 @@
+id: m0-l8
+title:
+  en: Excel essentials for finance
+  he: יסודות Excel למימון
+duration: 8
+cards:
+  - type: intro
+    emoji: 📊
+    title:
+      en: Excel — your second brain
+      he: Excel — המוח השני שלכם
+    body:
+      en: >-
+        You will use Excel constantly — for client portfolios, what-ifs in meetings, and the Mikzoit exam itself.
+        Memorize these few functions; everything else builds on them.
+      he: >-
+        אתם תשתמשו ב-Excel ללא הפסקה — לתיקי לקוחות, לתרחישים בפגישות, ולמבחן המקצועית עצמו. שננו את הפונקציות הבודדות
+        הללו; כל השאר נבנה עליהן.
+  - type: table
+    title:
+      en: The 10 functions you must know
+      he: עשר הפונקציות שחייבים לדעת
+    headers:
+      - en: Function
+        he: פונקציה
+      - en: What it does
+        he: מה היא עושה
+      - en: Example
+        he: דוגמה
+    rows:
+      - - '=PV(rate, n, pmt, [fv])'
+        - en: Present value of an annuity
+          he: ערך נוכחי של אנונה
+        - '=PV(0.05, 10, -1000) → 7,721.73'
+      - - '=FV(rate, n, pmt, [pv])'
+        - en: Future value
+          he: ערך עתידי
+        - '=FV(0.05, 10, -1000) → 12,577.89'
+      - - '=PMT(rate, n, pv)'
+        - en: Loan payment
+          he: תשלום הלוואה
+        - '=PMT(0.05, 10, 100000) → 12,950.46'
+      - - '=NPV(rate, range)'
+        - en: Net present value
+          he: ערך נוכחי נקי
+        - '=NPV(0.1, A1:A10)'
+      - - '=IRR(range)'
+        - en: Internal rate of return
+          he: תשואה פנימית
+        - '=IRR(A1:A10)'
+      - - '=RATE(n, pmt, pv)'
+        - en: Implied rate
+          he: ריבית מגולמת
+        - '=RATE(10, -1000, 7721.73)'
+      - - '=NPER(rate, pmt, pv)'
+        - en: Periods needed
+          he: מספר תקופות
+        - '=NPER(0.05, -1000, 7721.73)'
+      - - '=IF(cond, a, b)'
+        - en: Branching
+          he: הסתעפות
+        - '=IF(A1>0, "ok", "neg")'
+      - - '=SUMPRODUCT(a, b)'
+        - en: Weighted sum
+          he: סכום משוקלל
+        - en: For weighted-avg returns
+          he: לחישוב ממוצע תשואות משוקלל
+      - - Goal Seek / Solver
+        - en: Reverse-engineer inputs
+          he: הנדסה לאחור של קלטים
+        - en: Find rate s.t. NPV = 0
+          he: מצאו ריבית כך ש-NPV = 0
+    note:
+      en: 'In Israeli Excel: PV → ערך נוכחי, FV → ערך עתידי, PMT → תשלום. Same logic.'
+      he: 'ב-Excel בעברית: PV → ערך נוכחי, FV → ערך עתידי, PMT → תשלום. אותה לוגיקה.'
+  - type: concept
+    eyebrow:
+      en: Term — sign convention
+      he: מושג — קונבנציית סימנים
+    title:
+      en: Outflows are negative, inflows positive
+      he: יציאות שליליות, כניסות חיוביות
+    body:
+      en: >-
+        Excel finance functions use signed cash flows: outflows (money you pay) negative, inflows (money you receive)
+        positive. Forget this and you will get the wrong sign on PV/FV — a classic interview trap.
+      he: >-
+        פונקציות המימון של Excel משתמשות בתזרימים עם סימן: יציאות (כסף שאתם משלמים) שליליות, כניסות (כסף שאתם מקבלים)
+        חיוביות. תשכחו מזה — תקבלו סימן שגוי ב-PV/FV — מלכודת קלאסית בראיון.
+    warn:
+      title:
+        en: Common mistake
+        he: טעות נפוצה
+      body:
+        en: >-
+          =PV(0.05, 10, 1000) returns −7,721.73 (the value of paying ₪1,000/yr). Use −1,000 if you want a positive PV
+          from a bond viewpoint.
+        he: >-
+          =PV(0.05, 10, 1000) מחזיר −7,721.73 (ערך של תשלום ₪1,000 בשנה). השתמשו ב-1,000− אם אתם רוצים PV חיובי מנקודת
+          מבט של אג״ח.
+  - type: concept
+    eyebrow:
+      en: Pro tip — NPV vs IRR in Excel
+      he: טיפ — NPV מול IRR ב-Excel
+    title:
+      en: '=NPV does NOT include period 0'
+      he: '=NPV לא כולל את תקופה 0'
+    body:
+      en: >-
+        Excel's =NPV() assumes the *first* number in your range is at period 1, not period 0. To get a real NPV
+        including the upfront investment, do: cf0 + NPV(rate, cf1:cfn). Almost everyone gets this wrong the first time.
+      he: >-
+        =NPV() ב-Excel מניח שהמספר הראשון בטווח הוא בתקופה 1, לא תקופה 0. כדי לקבל NPV אמיתי הכולל את ההשקעה הראשונית:
+        cf0 + NPV(rate, cf1:cfn). כמעט כולם טועים בזה בפעם הראשונה.
+    gold:
+      title:
+        en: IRR is forgiving
+        he: IRR סלחני
+      body:
+        en: >-
+          =IRR() does include period 0. If your first cash flow is the negative investment, IRR computes as expected.
+          Excel is consistent — just inconsistent with itself between NPV and IRR.
+        he: >-
+          =IRR() כן כולל תקופה 0. אם התזרים הראשון הוא ההשקעה השלילית, IRR מחשב כצפוי. Excel עקבי — פשוט לא עקבי עם עצמו
+          בין NPV ל-IRR.
+  - type: example
+    title:
+      en: 'Story: building a TVM model'
+      he: 'סיפור: בניית מודל TVM'
+    problem:
+      en: >-
+        You're meeting a client tomorrow about saving for their child's university (15 years away, target ₪400k). They
+        can save ₪X monthly at expected 5% return. What monthly savings does it take?
+      he: >-
+        יש לכם פגישה עם לקוח מחר על חיסכון לאוניברסיטה של הילד (בעוד 15 שנה, יעד ₪400k). הוא יכול לחסוך ₪X בחודש בתשואה
+        צפויה של 5%. כמה צריך לחסוך בחודש?
+    steps:
+      - label:
+          en: Setup in Excel
+          he: הגדרה ב-Excel
+        body:
+          en: >-
+            Periods n = 15 × 12 = 180. Rate per period = 5%/12. Future value goal = 400,000. PV today = 0 (starting from
+            scratch).
+          he: תקופות n = 15 × 12 = 180. ריבית לתקופה = 5%/12. יעד ערך עתידי = 400,000. PV היום = 0 (מתחילים מאפס).
+      - label:
+          en: Use PMT
+          he: שימוש ב-PMT
+        body:
+          en: '=PMT(0.05/12, 180, 0, -400000)'
+          he: '=PMT(0.05/12, 180, 0, -400000)'
+        formula: returns ≈ ₪1,496 / month
+      - label:
+          en: Sanity check
+          he: מבחן הגיון
+        body:
+          en: 1,496 × 180 = ₪269k of contributions. The other ₪131k is investment growth.
+          he: 1,496 × 180 = ₪269k בהפקדות. ה-₪131k הנותרים הם צמיחת ההשקעה.
+    answer:
+      en: ~₪1,496 per month for 15 years
+      he: בערך ₪1,496 בחודש למשך 15 שנה
+  - type: check
+    q:
+      type: mc
+      question:
+        en: You enter =PMT(0.05/12, 360, -500000). What does this compute?
+        he: אתם מקלידים =PMT(0.05/12, 360, -500000). מה זה מחשב?
+      choices:
+        - en: The 360-month FV of ₪500,000 at 5%
+          he: FV של ₪500,000 ב-5% למשך 360 חודש
+        - en: The monthly payment on a ₪500,000 mortgage, 30 years, 5% nominal
+          he: תשלום חודשי על משכנתא של ₪500,000, 30 שנה, 5% נומינלי
+        - en: The IRR of a stream of 360 ₪500,000 cash flows
+          he: IRR של תזרים של 360 תזרימי ₪500,000
+        - en: The PV of 360 monthly payments of ₪500,000
+          he: PV של 360 תשלומים חודשיים של ₪500,000
+      correct: 1
+      explanation:
+        en: PMT with monthly rate (0.05/12), 360 months, −500,000 PV gives the monthly mortgage payment.
+        he: PMT עם ריבית חודשית (0.05/12), 360 חודשים, PV של −500,000 נותן את התשלום החודשי של המשכנתא.
+  - type: check
+    q:
+      type: mc
+      question:
+        en: >-
+          You build a project model: A1 = −1000 (investment now), A2:A6 = +400 (5 years of cash flow). Which formula
+          gives the correct NPV at 10%?
+        he: >-
+          אתם בונים מודל פרויקט: A1 = −1000 (השקעה היום), A2:A6 = +400 (5 שנות תזרים). איזו נוסחה נותנת את ה-NPV הנכון
+          ב-10%?
+      choices:
+        - en: '=NPV(0.10, A1:A6)'
+          he: '=NPV(0.10, A1:A6)'
+        - en: '=NPV(0.10, A2:A6)'
+          he: '=NPV(0.10, A2:A6)'
+        - en: '=A1 + NPV(0.10, A2:A6)'
+          he: '=A1 + NPV(0.10, A2:A6)'
+        - en: '=NPV(0.10, A1:A6) + A1'
+          he: '=NPV(0.10, A1:A6) + A1'
+      correct: 2
+      explanation:
+        en: >-
+          =NPV() in Excel discounts every cell as if at period 1+. So you exclude A1 (period 0) from the function and
+          add it separately, undiscounted. The third option does this correctly.
+        he: >-
+          =NPV() ב-Excel מהוון כל תא כאילו הוא בתקופה 1 ומעלה. לכן לא כוללים את A1 (תקופה 0) בפונקציה ומוסיפים אותו
+          בנפרד, לא מהוון. האפשרות השלישית עושה זאת נכון.

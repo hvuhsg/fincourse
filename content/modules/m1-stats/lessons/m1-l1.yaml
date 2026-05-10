@@ -1,0 +1,49 @@
+id: m1-l1
+title: 'Describing data: mean, median, variance'
+duration: 8
+cards:
+  - type: intro
+    emoji: 📊
+    title: Descriptive statistics
+    body: Boil a dataset down to a few numbers that tell you center, spread, and shape.
+  - type: concept
+    title: 'Center: mean vs. median'
+    body: >-
+      Mean is sensitive to outliers; median is not. Returns distributions are usually fat-tailed, so median return tells
+      a different story than mean return.
+    formula: mean  =  Σxᵢ / n      median  =  middle value when sorted
+  - type: concept
+    title: 'Spread: variance & standard deviation'
+    formula: σ²  =  Σ(xᵢ − μ)² / n      σ  =  √σ²
+    body: Standard deviation has the same units as the data — that's why it's the go-to risk measure in finance.
+    callout:
+      title: Sample vs. population
+      body: For a sample, divide by (n − 1) not n. This is the unbiased estimator and what Excel's STDEV.S uses.
+  - type: concept
+    title: Covariance & correlation
+    formula: Cov(X,Y) = Σ(xᵢ−μx)(yᵢ−μy)/n     ρ = Cov(X,Y) / (σx σy)
+    body: >-
+      Correlation rescales covariance to [−1, +1]. Diversification works because portfolio variance depends on
+      covariances, not just individual variances.
+  - type: check
+    q:
+      type: mc
+      question: 'Returns: 5%, -3%, 10%, 8%, 0%. The mean is:'
+      choices:
+        - 3%
+        - 4%
+        - 5%
+        - 6%
+      correct: 1
+      explanation: (5 − 3 + 10 + 8 + 0)/5 = 20/5 = 4%.
+  - type: check
+    q:
+      type: mc
+      question: 'If two assets have correlation = +1, the portfolio standard deviation is:'
+      choices:
+        - Lower than the individual sds
+        - Equal to the weighted average of the sds
+        - Higher than both
+        - Always zero
+      correct: 1
+      explanation: Perfect positive correlation gives no diversification benefit; portfolio σ = w₁σ₁ + w₂σ₂.

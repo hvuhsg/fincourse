@@ -1,0 +1,26 @@
+id: m6-l1
+title: Investment Policy Statement (IPS)
+duration: 8
+cards:
+  - type: intro
+    emoji: 📋
+    title: Every portfolio starts with an IPS.
+    body: The Investment Policy Statement is the contract between you and the client. Five mandatory components.
+  - type: concept
+    title: The 5 R's — and 2 C's
+    bullets:
+      - Return — target and required
+      - Risk — tolerance & capacity
+      - Time horizon — short / medium / long
+      - Liquidity needs — predictable & unpredictable
+      - Tax situation — Israeli capital gains 25% (15% real for some)
+      - Constraints — legal, ESG, religious (e.g., Shariah-compliant)
+      - Unique circumstances — concentrated stock, family obligations
+    callout:
+      title: Why this exists
+      body: When markets crash, the IPS is the document you both refer to. It prevents emotional decisions.
+  - type: concept
+    title: 'Risk: tolerance vs. capacity'
+    body: >-
+      Tolerance = how much risk the client says they can stomach (psychological). Capacity = how much they can actually
+      afford to lose (financial). The lower of the two binds.
