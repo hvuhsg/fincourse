@@ -1,0 +1,17 @@
+id: m0
+short: '0'
+title:
+  en: Foundations
+  he: יסודות
+color: '#6c7a73'
+hours: 30
+examLabel:
+  en: Pre-requisite (no exam)
+  he: דרישת קדם (ללא מבחן)
+description:
+  en: >-
+    Core math, money concepts and Excel skills you need before tackling finance: compounding, annuities, mortgages,
+    NPV/IRR, real-vs-nominal, and the Excel functions every advisor uses.
+  he: >-
+    מתמטיקה בסיסית, מושגי כסף וכלי Excel הנחוצים לפני שצוללים אל המימון: ריבית דריבית, אנונות, משכנתאות, NPV/IRR, ריבית
+    ריאלית מול נומינלית, ופונקציות ה-Excel שכל יועץ משתמש בהן.

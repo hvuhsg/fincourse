@@ -1,0 +1,196 @@
+questions:
+  - type: mc
+    question:
+      en: 'You invest ₪5,000 at 6% compounded annually. After 12 years, the FV is closest to:'
+      he: 'אתם משקיעים ₪5,000 ב-6% עם ריבית דריבית שנתית. אחרי 12 שנה, ה-FV הקרוב ביותר הוא:'
+    choices:
+      - en: ₪8,600
+        he: ₪8,600
+      - en: ₪10,060
+        he: ₪10,060
+      - en: ₪12,000
+        he: ₪12,000
+      - en: ₪14,200
+        he: ₪14,200
+    correct: 1
+    explanation:
+      en: 5,000 × 1.06¹² = 5,000 × 2.0122 ≈ ₪10,061.
+      he: 5,000 × 1.06¹² = 5,000 × 2.0122 ≈ ₪10,061.
+  - type: mc
+    question:
+      en: 'A perpetuity pays ₪200/year. If the discount rate is 8%, PV is:'
+      he: 'אנונה צמיתה משלמת ₪200 בשנה. אם שיעור ההיוון הוא 8%, ה-PV הוא:'
+    choices:
+      - en: ₪1,600
+        he: ₪1,600
+      - en: ₪2,000
+        he: ₪2,000
+      - en: ₪2,500
+        he: ₪2,500
+      - en: ₪25,000
+        he: ₪25,000
+    correct: 2
+    explanation:
+      en: PV of perpetuity = C / r = 200 / 0.08 = ₪2,500.
+      he: PV של אנונה צמיתה = C / r = 200 / 0.08 = ₪2,500.
+  - type: numeric
+    question:
+      en: PV of a 5-year annuity paying ₪1,000/yr at 4% (round to nearest integer)?
+      he: PV של אנונה ל-5 שנים שמשלמת ₪1,000 בשנה ב-4% (לעגל למספר השלם הקרוב)?
+    answer: 4452
+    tolerance: 5
+    prefix: ₪
+    explanation:
+      en: 1,000 × (1 − 1.04⁻⁵) / 0.04 = ₪4,451.82.
+      he: 1,000 × (1 − 1.04⁻⁵) / 0.04 = ₪4,451.82.
+  - type: mc
+    question:
+      en: Which Excel function returns the discount rate that makes NPV = 0?
+      he: איזו פונקציית Excel מחזירה את שיעור ההיוון שעבורו NPV = 0?
+    choices:
+      - en: '=NPV'
+        he: '=NPV'
+      - en: '=IRR'
+        he: '=IRR'
+      - en: '=RATE'
+        he: '=RATE'
+      - en: '=PMT'
+        he: '=PMT'
+    correct: 1
+    explanation:
+      en: IRR is defined as the rate at which NPV equals zero.
+      he: IRR מוגדר כריבית שעבורה NPV שווה לאפס.
+  - type: mc
+    question:
+      en: '"Continuous compounding" means:'
+      he: '"ריבית דריבית רציפה" משמעותה:'
+    choices:
+      - en: Compounding once a year, every year
+        he: צבירה פעם בשנה, בכל שנה
+      - en: Compounding daily
+        he: צבירה יומית
+      - en: Compounding the limit as frequency → ∞, giving FV = PV·e^(rt)
+        he: הגבול של תדירות הצבירה כשהיא שואפת לאינסוף, ונותן FV = PV·e^(rt)
+      - en: Compounding only on positive returns
+        he: צבירה רק על תשואות חיוביות
+    correct: 2
+    explanation:
+      en: As compounding frequency m → ∞, (1 + r/m)^(mt) → eʳᵗ.
+      he: כשתדירות הצבירה m שואפת לאינסוף, (1 + r/m)^(mt) → eʳᵗ.
+  - type: mc
+    question:
+      en: 'Rule of 72: at 9% growth, money doubles in approximately:'
+      he: 'כלל ה-72: ב-9% צמיחה, הכסף מוכפל בערך בעוד:'
+    choices:
+      - en: 4 years
+        he: 4 שנים
+      - en: 6 years
+        he: 6 שנים
+      - en: 8 years
+        he: 8 שנים
+      - en: 12 years
+        he: 12 שנים
+    correct: 2
+    explanation:
+      en: 72 / 9 = 8 years.
+      he: 72 / 9 = 8 שנים.
+  - type: numeric
+    question:
+      en: A loan of ₪100,000 over 5 years at 6% nominal annual requires what *annual* payment?
+      he: הלוואה של ₪100,000 ל-5 שנים ב-6% שנתי נומינלי דורשת איזה תשלום שנתי?
+    answer: 23739.64
+    tolerance: 5
+    prefix: ₪
+    explanation:
+      en: PMT = 100,000 × 0.06 / (1 − 1.06⁻⁵) ≈ ₪23,739.64.
+      he: PMT = 100,000 × 0.06 / (1 − 1.06⁻⁵) ≈ ₪23,739.64.
+  - type: mc
+    question:
+      en: 'Effective annual rate for 8% nominal, monthly compounding, is closest to:'
+      he: 'ריבית שנתית אפקטיבית עבור 8% נומינלי בצבירה חודשית קרובה ביותר ל:'
+    choices:
+      - en: 8.00%
+        he: 8.00%
+      - en: 8.16%
+        he: 8.16%
+      - en: 8.30%
+        he: 8.30%
+      - en: 8.49%
+        he: 8.49%
+    correct: 2
+    explanation:
+      en: (1 + 0.08/12)¹² − 1 = 8.30%.
+      he: (1 + 0.08/12)¹² − 1 = 8.30%.
+  - type: mc
+    question:
+      en: 'You compute IRR = 9% on a 5-year project. Your hurdle rate is 11%. NPV at 11% will be:'
+      he: 'חישבתם IRR = 9% על פרויקט בן 5 שנים. ריבית הסף 11%. NPV ב-11% יהיה:'
+    choices:
+      - en: Exactly zero
+        he: בדיוק אפס
+      - en: Positive
+        he: חיובי
+      - en: Negative
+        he: שלילי
+      - en: Cannot say
+        he: לא ניתן לקבוע
+    correct: 2
+    explanation:
+      en: >-
+        IRR = 9% means NPV = 0 at 9%. Discounting more heavily (at 11%) shrinks the PV of inflows ⇒ NPV becomes
+        negative. Reject.
+      he: IRR = 9% פירושו NPV = 0 ב-9%. היוון בחומרה גדולה יותר (ב-11%) מצמצם את PV של ההכנסות ⇒ NPV הופך שלילי. לדחות.
+  - type: mc
+    question:
+      en: >-
+        Your client has a 1-year deposit at 5% nominal, while inflation runs 4%. Using the exact Fisher equation, the
+        real rate is closest to:
+      he: >-
+        ללקוח שלכם פיקדון לשנה ב-5% נומינלי, ואינפלציה רצה ב-4%. לפי משוואת פישר המדויקת, הריבית הריאלית הקרובה ביותר
+        היא:
+    choices:
+      - en: 0.96%
+        he: 0.96%
+      - en: 1.00%
+        he: 1.00%
+      - en: 1.04%
+        he: 1.04%
+      - en: 5.00%
+        he: 5.00%
+    correct: 0
+    explanation:
+      en: (1.05 / 1.04) − 1 = 0.00961 = 0.96%. The approximation gives 1%, slightly too high.
+      he: (1.05 / 1.04) − 1 = 0.00961 = 0.96%. הקירוב נותן 1%, קצת גבוה מדי.
+  - type: numeric
+    question:
+      en: >-
+        A ₪50,000 personal loan, 4 years, 8% nominal annual, monthly payments. What is the monthly payment? (Round to
+        nearest integer.)
+      he: הלוואה אישית של ₪50,000, ל-4 שנים, 8% שנתי נומינלי, תשלומים חודשיים. מהו התשלום החודשי? (לעגל למספר השלם הקרוב.)
+    answer: 1221
+    tolerance: 3
+    prefix: ₪
+    explanation:
+      en: monthly r = 0.08/12, n = 48. PMT = 50,000 × 0.006667 / (1 − 1.006667⁻⁴⁸) ≈ ₪1,220.92.
+      he: ריבית חודשית r = 0.08/12, n = 48. PMT = 50,000 × 0.006667 / (1 − 1.006667⁻⁴⁸) ≈ ₪1,220.92.
+  - type: mc
+    question:
+      en: In year 1 of a typical 25-year mortgage, what fraction of each payment is principal?
+      he: בשנה הראשונה של משכנתא טיפוסית ל-25 שנה, איזה חלק מכל תשלום הוא קרן?
+    choices:
+      - en: Roughly half
+        he: בערך חצי
+      - en: A small fraction (most goes to interest)
+        he: חלק קטן (רוב הולך לריבית)
+      - en: All of it (interest is paid up front)
+        he: הכל (הריבית משולמת מראש)
+      - en: It depends entirely on the loan amount, not the structure
+        he: תלוי לגמרי בסכום ההלוואה, לא במבנה
+    correct: 1
+    explanation:
+      en: >-
+        Early payments are mostly interest because interest = balance × monthly rate, and the balance is near maximum.
+        Principal share grows as the balance shrinks.
+      he: >-
+        תשלומים מוקדמים הם רובם ריבית כי ריבית = יתרה × ריבית חודשית, והיתרה קרובה למקסימום. חלק הקרן גדל ככל שהיתרה
+        קטנה.

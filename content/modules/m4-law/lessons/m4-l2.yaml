@@ -1,0 +1,35 @@
+id: m4-l2
+title: The advisor's duties
+duration: 10
+cards:
+  - type: intro
+    emoji: 🤝
+    title: Five core duties
+    body: These are the questions on every ethics scenario. Memorize them.
+  - type: concept
+    title: 1. Loyalty (חובת אמונים)
+    body: >-
+      Act exclusively in the client's interest. No self-dealing, no side payments, no using client info for your own
+      benefit.
+  - type: concept
+    title: 2. Diligence & skill (זהירות)
+    body: The standard is what a "reasonable advisor" would do. Stay current; if outside your competence, refer.
+  - type: concept
+    title: 3. Suitability (התאמה)
+    body: >-
+      Advice must match the client's profile: needs, financial situation, knowledge, experience, and risk tolerance.
+      Document it.
+    callout:
+      title: KYC
+      body: Know Your Client. You must conduct a structured intake before advising. Keep records ≥ 7 years.
+  - type: concept
+    title: 4. Disclosure (גילוי)
+    body: >-
+      Tell the client about: conflicts, affiliations, fees, risks. Marketers must especially flag their tie to specific
+      products.
+  - type: concept
+    title: 5. Confidentiality (סודיות)
+    body: Don't share client info except where law requires (court order, anti-money-laundering reporting).
+  - type: interactive
+    widget: EthicsScenario
+    title: 'Decision tree: Is this OK?'

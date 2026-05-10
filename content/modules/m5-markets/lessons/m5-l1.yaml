@@ -1,0 +1,48 @@
+id: m5-l1
+title: 'Bonds: pricing, yields, duration'
+duration: 12
+cards:
+  - type: intro
+    emoji: 🪙
+    title: A bond is a stream of cash flows
+    body: Coupons + a final principal. Once you can value a stream of cash flows, you can value a bond.
+  - type: concept
+    title: Bond price = PV of cash flows
+    formula: P  =  Σ  C / (1+y)ᵗ  +  F / (1+y)ⁿ
+    body: Where C = coupon, F = face, y = yield-to-maturity, n = periods.
+    callout:
+      title: Inverse rule
+      body: Yields ↑ ⇒ prices ↓ (and vice versa). Long-maturity bonds move more for the same yield change.
+  - type: concept
+    title: YTM in plain English
+    body: >-
+      YTM is the single discount rate that makes the bond price equal the PV of its cash flows. It's the IRR of holding
+      the bond to maturity.
+  - type: interactive
+    widget: BondPricer
+    title: Try a bond pricer
+  - type: concept
+    title: Duration — interest-rate sensitivity
+    formula: ΔP/P  ≈  − D_mod × Δy
+    body: Modified duration tells you % price change for a 1% yield move. A 7-yr-duration bond loses ~7% if yields rise 1%.
+    callout:
+      title: Convexity
+      body: >-
+        Second-order correction. Bonds are slightly more convex than the linear-duration approximation suggests; it's a
+        positive feature for bondholders.
+  - type: concept
+    title: The yield curve
+    body: >-
+      Plot of yields by maturity. Normally upward sloping. Inverted (long < short) historically precedes recessions.
+      Israeli curve watched for BoI policy expectations.
+  - type: check
+    q:
+      type: mc
+      question: A bond has duration = 6, current price 100, yield rises 0.5%. New price ≈
+      choices:
+        - '97.0'
+        - '99.7'
+        - '100.3'
+        - '103.0'
+      correct: 0
+      explanation: ΔP/P ≈ −6 × 0.005 = −3%. New price ≈ 97.

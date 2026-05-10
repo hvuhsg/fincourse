@@ -1,0 +1,191 @@
+id: m0-l3
+title:
+  en: Simple vs compound — the difference that matters
+  he: ריבית פשוטה מול ריבית דריבית — ההבדל שחשוב
+duration: 8
+cards:
+  - type: intro
+    emoji: 🌱
+    title:
+      en: Two ways interest can grow
+      he: שתי דרכים שריבית יכולה לצמוח
+    body:
+      en: >-
+        There are two ways money can earn interest. They sound similar — they are not. Over decades, the difference is
+        enormous. Let's pull them apart.
+      he: יש שתי דרכים שכסף יכול לצבור ריבית. הן נשמעות דומות — הן לא. לאורך עשורים, ההבדל ענק. בואו נפריד ביניהן.
+  - type: concept
+    eyebrow:
+      en: Term — principal
+      he: מושג — קרן
+    title:
+      en: 'Principal: the amount you start with'
+      he: 'קרן: הסכום ההתחלתי'
+    body:
+      en: >-
+        In a deposit, the principal is what you put in. In a loan, the principal is what you borrowed. Interest is
+        calculated *on* the principal. Whenever you see "₪100,000 at 5%", the ₪100,000 is the principal.
+      he: >-
+        בפיקדון, הקרן היא מה שהפקדתם. בהלוואה, הקרן היא מה שלוויתם. הריבית מחושבת על הקרן. בכל פעם שאתם רואים "₪100,000
+        ב-5%", ה-₪100,000 הם הקרן.
+  - type: concept
+    eyebrow:
+      en: Term — simple interest
+      he: מושג — ריבית פשוטה
+    title:
+      en: 'Simple: interest only on the principal'
+      he: 'פשוטה: ריבית רק על הקרן'
+    body:
+      en: >-
+        Each year you earn the same interest amount: principal × rate. The interest does not earn interest. After n
+        years:
+      he: 'בכל שנה צוברים אותו סכום ריבית: קרן × ריבית. הריבית עצמה לא צוברת ריבית. אחרי n שנים:'
+    formula: FV  =  PV × (1 + r · n)
+    callout:
+      title:
+        en: Where you see this
+        he: איפה רואים את זה
+      body:
+        en: >-
+          Short-term loans, some Israeli bank deposits with under-1-year terms, and bond coupons treated in isolation.
+          Most government student aid uses simple interest while you study, then switches.
+        he: >-
+          הלוואות קצרות מועד, חלק מפיקדונות בנקאיים בישראל מתחת לשנה, וקופונים של אג״ח כשמתייחסים אליהם בנפרד. רוב סיוע
+          המדינה לסטודנטים משתמש בריבית פשוטה בזמן הלימודים, ואז עובר לריבית דריבית.
+  - type: concept
+    eyebrow:
+      en: Term — compound interest
+      he: מושג — ריבית דריבית
+    title:
+      en: 'Compound: interest earns interest'
+      he: 'ריבית דריבית: הריבית מרוויחה ריבית'
+    body:
+      en: >-
+        Each year's interest is added to the balance, and next year's interest is calculated on the new (bigger)
+        balance. Same compounding formula you saw before:
+      he: >-
+        הריבית של כל שנה מתווספת ליתרה, וריבית השנה הבאה מחושבת על היתרה החדשה (הגדולה יותר). אותה נוסחת ריבית דריבית
+        שכבר ראיתם:
+    formula: FV  =  PV × (1 + r)ⁿ
+    callout:
+      title:
+        en: Einstein (allegedly)
+        he: איינשטיין (כביכול)
+      body:
+        en: >-
+          "Compound interest is the eighth wonder of the world. He who understands it, earns it; he who doesn't, pays
+          it." Probably apocryphal — but the math is real.
+        he: >-
+          "ריבית דריבית היא הפלא השמיני של העולם. מי שמבין אותה — מרוויח אותה; מי שלא — משלם עליה." כנראה ציטוט בדוי —
+          אבל המתמטיקה אמיתית.
+  - type: interactive
+    widget: CompoundVsSimple
+    title:
+      en: See the gap
+      he: ראו את הפער
+  - type: example
+    title:
+      en: 'Story: two friends, two banks'
+      he: 'סיפור: שני חברים, שני בנקים'
+    problem:
+      en: >-
+        Yuval and Maya each deposit ₪10,000. Yuval's bank pays 6% simple interest. Maya's pays 6% compound, annually.
+        After 30 years, what does each have?
+      he: >-
+        יובל ומאיה כל אחד מפקיד ₪10,000. הבנק של יובל משלם 6% ריבית פשוטה. הבנק של מאיה משלם 6% ריבית דריבית שנתית. אחרי
+        30 שנה, כמה יש לכל אחד?
+    steps:
+      - label:
+          en: Yuval (simple)
+          he: יובל (פשוטה)
+        body:
+          en: FV = 10,000 × (1 + 0.06 × 30) = 10,000 × 2.8
+          he: FV = 10,000 × (1 + 0.06 × 30) = 10,000 × 2.8
+        formula: FV = ₪28,000
+      - label:
+          en: Maya (compound)
+          he: מאיה (דריבית)
+        body:
+          en: FV = 10,000 × 1.06^30
+          he: FV = 10,000 × 1.06^30
+        formula: FV ≈ ₪57,435
+      - label:
+          en: The gap
+          he: הפער
+        body:
+          en: >-
+            Maya has roughly double. Same rate, same starting amount, same 30 years — but compound bends the curve up
+            while simple stays a straight line.
+          he: >-
+            למאיה יש בערך פי שניים. אותה ריבית, אותו סכום התחלתי, אותן 30 שנים — אבל ריבית דריבית מכופפת את העקומה כלפי
+            מעלה בעוד הפשוטה נשארת קו ישר.
+    answer:
+      en: 'Yuval: ₪28,000   ·   Maya: ~₪57,435'
+      he: 'יובל: ₪28,000   ·   מאיה: ~₪57,435'
+  - type: concept
+    eyebrow:
+      en: Term — compounding frequency
+      he: מושג — תדירות צבירה
+    title:
+      en: How often interest gets added matters
+      he: התדירות שבה הריבית מתווספת חשובה
+    body:
+      en: >-
+        If you earn 12% nominal but it compounds monthly, your true (effective) yearly rate is (1 + 0.12/12)^12 − 1 ≈
+        12.68%. The more often interest is added back, the bigger the year-end total.
+      he: >-
+        אם מרוויחים 12% נומינלי אבל הצבירה חודשית, הריבית השנתית האמיתית (האפקטיבית) היא (1 + 0.12/12)^12 − 1 ≈ 12.68%.
+        ככל שהריבית מתווספת יותר פעמים, כך הסך-הכל בסוף השנה גדול יותר.
+    formula: EAR  =  (1 + r/m)ᵐ − 1
+    gold:
+      title:
+        en: The acronym you will see
+        he: הקיצור שתראו
+      body:
+        en: >-
+          EAR = Effective Annual Rate. APR (or "nominal") is what banks quote; EAR is what you actually earn. The exam
+          will trick you with this.
+        he: >-
+          EAR = ריבית שנתית אפקטיבית (Effective Annual Rate). APR (או "נומינלית") היא מה שהבנקים מצטטים; EAR היא מה
+          שבאמת מרוויחים. המבחן ינסה להפיל אתכם על זה.
+  - type: numericPractice
+    title:
+      en: Effective annual rate
+      he: ריבית שנתית אפקטיבית
+    body:
+      en: A credit card has 18% nominal annual rate, compounded monthly. What is the EAR? Enter as a percent (e.g. 19.5).
+      he: לכרטיס אשראי 18% ריבית שנתית נומינלית בצבירה חודשית. מהו ה-EAR? הזינו כאחוז (לדוגמה 19.5).
+    label:
+      en: EAR
+      he: EAR
+    answer: 19.56
+    tolerance: 0.1
+    hint:
+      en: (1 + 0.18/12)^12 − 1, then × 100.
+      he: (1 + 0.18/12)^12 − 1, ואז כפול 100.
+    suffix: '%'
+  - type: check
+    q:
+      type: mc
+      question:
+        en: >-
+          A 5-year ₪10,000 deposit at 8% per year. Simple interest gives FV = ₪14,000. Compound gives FV ≈ ₪14,693. The
+          extra ₪693 is:
+        he: >-
+          פיקדון של ₪10,000 ל-5 שנים ב-8% שנתי. ריבית פשוטה נותנת FV = ₪14,000. ריבית דריבית נותנת FV ≈ ₪14,693. ה-₪693
+          הנוספים הם:
+      choices:
+        - en: A bonus the bank pays for being a long-term customer
+          he: בונוס שהבנק משלם על היותך לקוח לטווח ארוך
+        - en: Interest earned on previous years' interest
+          he: ריבית שהורווחה על ריבית של שנים קודמות
+        - en: A penalty avoided by not withdrawing early
+          he: קנס שנחסך כי לא נמשך מוקדם
+        - en: Inflation-adjusted gain
+          he: רווח מותאם אינפלציה
+      correct: 1
+      explanation:
+        en: >-
+          The extra is exactly the interest-on-interest that compound delivers and simple does not. It grows with time
+          and rate.
+        he: התוספת היא בדיוק הריבית-על-ריבית שריבית דריבית מספקת וריבית פשוטה לא. היא צומחת עם הזמן והריבית.

@@ -1,0 +1,30 @@
+- front: YTM
+  back: Yield to Maturity — single discount rate that equates bond price to PV of cash flows.
+- front: Duration
+  back: Weighted-avg time to cash flows. Modified duration ≈ % price change per 1% yield change.
+- front: Convexity
+  back: Curvature of the price-yield relation. Adds positive correction beyond duration.
+- front: Galil
+  back: CPI-indexed Israeli government bond. Real return + inflation.
+- front: Shahar
+  back: Nominal fixed-rate Israeli government bond.
+- front: Gordon Growth
+  back: P = D₁ / (r − g). Perpetuity-with-growth dividend model.
+- front: CAPM
+  back: E(R) = Rf + β·(E(Rm) − Rf). Required return as function of systematic risk.
+- front: Forward price
+  back: F = S(1+r)^t. Set by no-arbitrage between spot + financing cost and future delivery.
+- front: Put-call parity
+  back: C − P = S − K·e⁻ʳᵗ. Synthetic equivalence between options and stock+cash.
+- front: Delta (Δ)
+  back: Sensitivity of option price to underlying price. Calls 0→1, puts −1→0.
+- front: Vega
+  back: Sensitivity of option price to implied volatility. Long options ⇒ positive vega.
+- front: Theta
+  back: Time decay. Options lose value daily; theta is negative for long options.
+- front: Sharpe ratio
+  back: (R − Rf) / σ. Excess return per unit of total risk.
+- front: Efficient frontier
+  back: Set of portfolios with max return for each risk level (or min risk for each return).
+- front: SML
+  back: Security Market Line — graphs CAPM in (β, return) space.

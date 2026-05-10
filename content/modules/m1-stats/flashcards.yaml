@@ -1,0 +1,20 @@
+- front: σ (sigma)
+  back: Standard deviation — square root of variance. Most-used risk measure in finance.
+- front: Covariance
+  back: 'How two variables move together. Sign matters: positive = same direction.'
+- front: Correlation ρ
+  back: Rescaled covariance, in [−1, +1]. Used for diversification analysis.
+- front: Beta β
+  back: Slope of regression of asset returns on market returns. CAPM uses it for systematic risk.
+- front: Z-score
+  back: (x − μ) / σ — number of standard deviations from the mean.
+- front: CLT
+  back: Central Limit Theorem — sample mean of any distribution → normal as n grows.
+- front: Bayes' rule
+  back: P(A|B) = P(B|A)·P(A) / P(B). Updates beliefs given evidence.
+- front: p-value
+  back: Prob. of observing this data (or more extreme) if H₀ is true. Reject H₀ if p < α.
+- front: R²
+  back: Coefficient of determination — share of variance in y explained by x.
+- front: Confidence interval
+  back: Range that contains the true parameter with stated probability (typically 95%).

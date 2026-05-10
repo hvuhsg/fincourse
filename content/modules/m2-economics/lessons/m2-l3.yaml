@@ -1,0 +1,35 @@
+id: m2-l3
+title: GDP, inflation & unemployment
+duration: 8
+cards:
+  - type: intro
+    emoji: 🇮🇱
+    title: The macro vital signs
+    body: GDP, CPI, and unemployment are the numbers the Bank of Israel watches every month.
+  - type: concept
+    title: GDP — three views, one number
+    bullets:
+      - 'Production: sum of value-added across firms'
+      - 'Income: wages + profits + rents + taxes'
+      - 'Expenditure: C + I + G + (X − M) — the famous equation'
+  - type: concept
+    title: Real vs. nominal
+    formula: Real GDP  =  Nominal GDP / GDP deflator
+    body: Nominal includes inflation; real strips it out. When you read "growth slowed", it means real GDP growth.
+  - type: concept
+    title: CPI vs. PPI
+    body: CPI tracks consumer basket prices; PPI tracks producer prices. PPI often leads CPI by 1–2 quarters.
+    callout:
+      title: Israel target
+      body: BoI targets 1–3% inflation. Outside the band ⇒ pressure to act.
+  - type: check
+    q:
+      type: mc
+      question: 'CPI is up 4%. Real wages flat. Nominal wages must have grown by:'
+      choices:
+        - 0%
+        - ~2%
+        - ~4%
+        - ~8%
+      correct: 2
+      explanation: Real ≈ Nominal − Inflation. If real = 0 and inflation = 4%, nominal grew ~4%.

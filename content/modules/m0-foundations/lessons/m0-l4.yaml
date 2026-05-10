@@ -1,0 +1,175 @@
+id: m0-l4
+title:
+  en: Geometric series — the math behind annuities
+  he: סדרות הנדסיות — המתמטיקה שמאחורי אנונות
+duration: 10
+cards:
+  - type: intro
+    emoji: ∑
+    title:
+      en: Sum of a geometric series
+      he: סכום של סדרה הנדסית
+    body:
+      en: >-
+        Annuities are streams of equal payments. To value them, you need to sum a geometric series. This is the most
+        useful identity in finance.
+      he: אנונות הן תזרימים של תשלומים שווים. כדי לתמחר אותן, צריך לסכם סדרה הנדסית. זוהי הזהות השימושית ביותר במימון.
+  - type: concept
+    eyebrow:
+      en: Term — annuity
+      he: מושג — אנונה
+    title:
+      en: 'Annuity: equal payments, equal intervals'
+      he: 'אנונה: תשלומים שווים בפערים שווים'
+    body:
+      en: >-
+        A series of identical cash flows at regular intervals (usually annual or monthly) for a fixed number of periods.
+        Examples: a mortgage, a rent contract, a pension payment, an insurance premium.
+      he: >-
+        סדרת תזרימים זהים בפערים קבועים (בדרך כלל שנתיים או חודשיים) למספר תקופות קבוע. דוגמאות: משכנתא, חוזה שכירות,
+        תשלום פנסיה, פרמיית ביטוח.
+    callout:
+      title:
+        en: Two flavors
+        he: שני סוגים
+      body:
+        en: >-
+          "Ordinary" annuity — payments at the *end* of each period (most common). "Annuity due" — payments at the
+          *start* of each period (e.g. rent, paid in advance). The end-of-period version is the default unless told
+          otherwise.
+        he: >-
+          אנונה "רגילה" — תשלומים בסוף כל תקופה (הנפוצה ביותר). אנונה "מוקדמת" (annuity due) — תשלומים בתחילת כל תקופה
+          (לדוגמה שכר דירה, משולם מראש). הגרסה של סוף-תקופה היא ברירת המחדל אלא אם נאמר אחרת.
+  - type: concept
+    title:
+      en: The closed-form sum
+      he: הסכום בצורה סגורה
+    body:
+      en: 'For a geometric series with first term a and ratio q (|q| < 1):'
+      he: 'עבור סדרה הנדסית עם איבר ראשון a ומנה q (|q| < 1):'
+    formula: S  =  a × (1 − qⁿ) / (1 − q)
+  - type: concept
+    title:
+      en: Annuity present value
+      he: ערך נוכחי של אנונה
+    body:
+      en: >-
+        A stream of n payments of C, discounted at r per period. Each payment is divided by (1+r)^t — that is the
+        geometric series. The closed form:
+      he: 'תזרים של n תשלומים בגובה C, מהוון בריבית r לתקופה. כל תשלום מחולק ב-(1+r)^t — זוהי הסדרה ההנדסית. הצורה הסגורה:'
+    formula: PV  =  C × [1 − (1 + r)⁻ⁿ] / r
+    callout:
+      title:
+        en: Why
+        he: למה
+      body:
+        en: >-
+          Each future C is discounted by 1/(1+r)^t. Plug q = 1/(1+r) into the geometric sum and rearrange. The bracketed
+          term [1 − (1+r)⁻ⁿ]/r is the "annuity factor" — same idea as Excel's PV.
+        he: >-
+          כל C עתידי מהוון ב-1/(1+r)^t. מציבים q = 1/(1+r) בסכום ההנדסי ומסדרים מחדש. הביטוי בסוגריים [1 − (1+r)⁻ⁿ]/r
+          הוא "מקדם האנונה" — אותו רעיון כמו ערך נוכחי ב-Excel.
+  - type: concept
+    eyebrow:
+      en: Term — perpetuity
+      he: מושג — קונסול / אנונה צמיתה
+    title:
+      en: 'Perpetuity: an annuity that never ends'
+      he: 'אנונה צמיתה: אנונה שלעולם לא נגמרת'
+    formula: PV  =  C / r
+    body:
+      en: >-
+        A bond paying C forever (no maturity) is worth C / r. Surprisingly clean: as n → ∞ in the annuity formula,
+        (1+r)⁻ⁿ → 0 and the bracket collapses to 1.
+      he: >-
+        אג״ח שמשלם C לנצח (ללא פדיון) שווה C / r. נקי באופן מפתיע: כש-n שואף לאינסוף בנוסחת האנונה, (1+r)⁻ⁿ שואף ל-0
+        והסוגריים מצטמצמים ל-1.
+    gold:
+      title:
+        en: Gordon growth model
+        he: מודל גורדון
+      body:
+        en: >-
+          If the perpetuity also grows at rate g (e.g. dividends growing 2%/yr), PV = C / (r − g). Used to value mature
+          companies. Required: r > g, otherwise the value blows up.
+        he: >-
+          אם האנונה הצמיתה גם צומחת בקצב g (למשל דיבידנדים צומחים 2% בשנה), PV = C / (r − g). משמש לתמחור חברות בוגרות.
+          תנאי הכרחי: r > g, אחרת הערך מתפוצץ.
+  - type: interactive
+    widget: TVMCalculator
+    title:
+      en: Try the compound calculator
+      he: נסו את מחשבון הריבית דריבית
+  - type: example
+    title:
+      en: 'Story: the retirement decision'
+      he: 'סיפור: ההחלטה הפנסיונית'
+    problem:
+      en: >-
+        David is retiring. His pension fund offers two options: take ₪500,000 lump sum today, or take ₪50,000 per year
+        for 20 years. He has access to a 5% return on safe bonds. Which is better in PV terms?
+      he: >-
+        דוד יוצא לפנסיה. קרן הפנסיה מציעה שתי אפשרויות: לקבל ₪500,000 כסכום חד-פעמי היום, או ₪50,000 בשנה למשך 20 שנה.
+        יש לו גישה לתשואה של 5% באג״ח בטוחות. מה עדיף בערך נוכחי?
+    steps:
+      - label:
+          en: Compute the annuity PV
+          he: חישוב PV של האנונה
+        body:
+          en: PV = 50,000 × [1 − 1.05⁻²⁰] / 0.05
+          he: PV = 50,000 × [1 − 1.05⁻²⁰] / 0.05
+        formula: PV = 50,000 × 12.462 ≈ ₪623,111
+      - label:
+          en: Compare
+          he: השוואה
+        body:
+          en: The annuity is worth ₪623k today vs the lump sum of ₪500k. The annuity is better by ~₪123k.
+          he: האנונה שווה ₪623k היום לעומת הסכום החד-פעמי של ₪500k. האנונה עדיפה בכ-₪123k.
+      - label:
+          en: Caveats David should consider
+          he: הסתייגויות שדוד צריך לשקול
+        body:
+          en: >-
+            Longevity risk (he might die before 20 years), inflation eating the fixed payments, lump sum gives
+            flexibility. Math is one input — not the whole decision.
+          he: >-
+            סיכון תוחלת חיים (יתכן שילך לעולמו לפני 20 שנה), אינפלציה שתשחק את התשלומים הקבועים, סכום חד-פעמי נותן
+            גמישות. המתמטיקה היא קלט אחד — לא ההחלטה המלאה.
+    answer:
+      en: Annuity ≈ ₪623,111 > lump sum ₪500,000
+      he: אנונה ≈ ₪623,111 > סכום חד-פעמי ₪500,000
+  - type: numericPractice
+    title:
+      en: Annuity practice
+      he: תרגול אנונה
+    body:
+      en: A 10-year annuity pays ₪1,000 at the end of each year. Discount rate 5%. What is its present value?
+      he: אנונה ל-10 שנים משלמת ₪1,000 בסוף כל שנה. ריבית היוון 5%. מהו הערך הנוכחי שלה?
+    label:
+      en: PV
+      he: PV
+    answer: 7721.73
+    tolerance: 5
+    hint:
+      en: 1,000 × (1 − 1.05⁻¹⁰) / 0.05
+      he: 1,000 × (1 − 1.05⁻¹⁰) / 0.05
+    prefix: ₪
+  - type: check
+    q:
+      type: mc
+      question:
+        en: A bond pays ₪1,200 forever, and the discount rate is 4%. What is its present value?
+        he: אג״ח משלם ₪1,200 לנצח, וריבית ההיוון היא 4%. מהו הערך הנוכחי?
+      choices:
+        - en: ₪12,000
+          he: ₪12,000
+        - en: ₪24,000
+          he: ₪24,000
+        - en: ₪30,000
+          he: ₪30,000
+        - en: ₪48,000
+          he: ₪48,000
+      correct: 2
+      explanation:
+        en: Perpetuity PV = C / r = 1,200 / 0.04 = ₪30,000. (No final principal repayment; it just keeps paying.)
+        he: PV של אנונה צמיתה = C / r = 1,200 / 0.04 = ₪30,000. (אין החזר קרן בסוף; פשוט ממשיך לשלם.)

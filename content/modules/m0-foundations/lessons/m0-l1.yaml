@@ -1,0 +1,107 @@
+id: m0-l1
+title:
+  en: Why this course exists
+  he: למה הקורס הזה קיים
+duration: 4
+cards:
+  - type: intro
+    emoji: 📜
+    title:
+      en: Welcome.
+      he: ברוכים הבאים.
+    body:
+      en: >-
+        In Israel, giving investment advice is a regulated profession. The ISA (Israel Securities Authority) hands out
+        the license — and to get one, you pass exams.
+      he: >-
+        בישראל, מתן ייעוץ השקעות הוא מקצוע מפוקח. רשות ניירות ערך (רשות ני״ע) מנפיקה את הרישיון — וכדי לקבל אותו, צריך
+        לעבור מבחנים.
+    tags:
+      - ISA
+      - יועץ השקעות
+  - type: concept
+    eyebrow:
+      en: The path
+      he: המסלול
+    title:
+      en: Five exams stand between you and the license.
+      he: חמישה מבחנים מפרידים בינך לבין הרישיון.
+    bullets:
+      - en: Statistics & Finance (20 MC)
+        he: סטטיסטיקה ומימון (20 שאלות אמריקאיות)
+      - en: Economics (20 MC)
+        he: כלכלה (20 שאלות אמריקאיות)
+      - en: Accounting (20 MC)
+        he: חשבונאות (20 שאלות אמריקאיות)
+      - en: Securities Law & Ethics (25 MC)
+        he: דיני ני״ע ואתיקה (25 שאלות אמריקאיות)
+      - en: Mikzoit Aleph — Capital Markets (20 MC)
+        he: מקצועית א׳ — שוקי הון (20 שאלות אמריקאיות)
+    callout:
+      title:
+        en: Pass mark
+        he: ציון מעבר
+      body:
+        en: 60 on every exam. With a relevant degree (Econ/Business/Accounting/Banking) the first three are waived.
+        he: 60 בכל מבחן. עם תואר רלוונטי (כלכלה / מנהל עסקים / חשבונאות / בנקאות) שלושת הראשונים מתבטלים.
+  - type: concept
+    eyebrow:
+      en: After the exams
+      he: אחרי המבחנים
+    title:
+      en: Then a 6-month apprenticeship
+      he: ולאחר מכן התמחות של 6 חודשים
+    body:
+      en: >-
+        You apprentice ≥30 hr/week under a licensed trainer (מאמן מורשה). At 18+ with a clean record, the ISA issues
+        your license. Total realistic time without a degree: 18–24 months.
+      he: >-
+        מתמחים לפחות 30 שעות בשבוע אצל מאמן מורשה. בגילאי 18+ עם עבר נקי, רשות ני״ע מנפיקה את הרישיון. הזמן הריאלי הכולל
+        ללא תואר: 18–24 חודשים.
+    gold:
+      title:
+        en: This course
+        he: הקורס הזה
+      body:
+        en: Covers all 5 exams in 7 modules. Bite-sized cards, calculators, scenarios, mock papers. You drive the pace.
+        he: מכסה את כל 5 המבחנים ב-7 מודולים. כרטיסיות קצרות, מחשבונים, תרחישים, ומבחני הדמיה. אתם קובעים את הקצב.
+  - type: concept
+    eyebrow:
+      en: How modules work
+      he: איך המודולים עובדים
+    title:
+      en: Each module follows the same loop.
+      he: כל מודול עובד באותה לולאה.
+    bullets:
+      - en: Lessons — short cards with concepts, examples, and interactives
+        he: שיעורים — כרטיסיות קצרות עם מושגים, דוגמאות, ואלמנטים אינטראקטיביים
+      - en: Flashcards — drill terms before the test
+        he: כרטיסיות — תרגול מושגים לפני המבחן
+      - en: Module quiz — pass at 60%, aim for 75%+
+        he: מבחן מודול — מעבר ב-60%, כדאי לכוון ל-75%+
+      - en: When all modules are clear, the Final Mock State Exam
+        he: לאחר השלמת כל המודולים — מבחן ההדמיה הסופי
+  - type: concept
+    eyebrow:
+      en: The mental model
+      he: המודל המנטלי
+    title:
+      en: Finance is one idea, 100 disguises.
+      he: מימון זה רעיון אחד ב-100 תחפושות.
+    body:
+      en: >-
+        Almost every finance question reduces to: "what is this future cash worth today?" Bonds, stocks, mortgages,
+        projects, options, pensions — all of them. Get the mental model for cash-flow-over-time and the rest is
+        bookkeeping.
+      he: >-
+        כמעט כל שאלה במימון מצטמצמת ל: "מה שווה תזרים העתידי הזה היום?" אג״ח, מניות, משכנתאות, פרויקטים, אופציות, פנסיות
+        — כולן. השיגו את המודל של תזרים-לאורך-זמן וכל השאר זה ניהול ספרים.
+    callout:
+      title:
+        en: The unifying equation
+        he: המשוואה המאחדת
+      body:
+        en: >-
+          Value today = Σ (future cash flow) / (1 + r)ᵗ. Memorize this. We are about to spend an entire module unpacking
+          why.
+        he: ערך היום = Σ (תזרים עתידי) / (1 + r)ᵗ. שננו אותה. אנחנו עומדים להקדיש מודול שלם להסביר מדוע.

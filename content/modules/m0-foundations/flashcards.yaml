@@ -1,0 +1,128 @@
+- front: PV
+  back:
+    en: Present Value — today's value of a future cash flow, discounted by the interest rate.
+    he: ערך נוכחי — שווי היום של תזרים עתידי, מהוון בריבית.
+- front: FV
+  back:
+    en: 'Future Value — what an amount today grows to after n periods at rate r: FV = PV × (1+r)ⁿ.'
+    he: 'ערך עתידי — לכמה הסכום של היום צומח אחרי n תקופות בריבית r: FV = PV × (1+r)ⁿ.'
+- front:
+    en: Principal
+    he: קרן
+  back:
+    en: The starting amount of a loan or deposit. Interest is calculated on the principal.
+    he: הסכום ההתחלתי של הלוואה או פיקדון. הריבית מחושבת על הקרן.
+- front:
+    en: Simple interest
+    he: ריבית פשוטה
+  back:
+    en: Interest calculated only on the principal. FV = PV × (1 + r·n). No interest-on-interest.
+    he: ריבית המחושבת רק על הקרן. FV = PV × (1 + r·n). אין ריבית על ריבית.
+- front:
+    en: Compound interest
+    he: ריבית דריבית
+  back:
+    en: Interest earns interest. FV = PV × (1 + r)ⁿ. The default in nearly all real finance.
+    he: ריבית מרוויחה ריבית. FV = PV × (1 + r)ⁿ. ברירת המחדל כמעט בכל המימון האמיתי.
+- front:
+    en: Compounding frequency
+    he: תדירות צבירה
+  back:
+    en: How many times per year interest is added back to the balance. More frequent ⇒ higher effective rate.
+    he: כמה פעמים בשנה הריבית מתווספת ליתרה. תדיר יותר ⇒ ריבית אפקטיבית גבוהה יותר.
+- front:
+    en: Effective Annual Rate (EAR)
+    he: ריבית שנתית אפקטיבית (EAR)
+  back:
+    en: (1 + r/m)ᵐ − 1, where m = compounding periods per year. The actual annual rate after compounding.
+    he: (1 + r/m)ᵐ − 1, כאשר m = תקופות צבירה בשנה. הריבית השנתית האמיתית לאחר צבירה.
+- front:
+    en: Annuity
+    he: אנונה
+  back:
+    en: A stream of equal periodic payments. PV = C × [1 − (1+r)⁻ⁿ] / r.
+    he: תזרים של תשלומים תקופתיים שווים. PV = C × [1 − (1+r)⁻ⁿ] / r.
+- front:
+    en: Annuity due
+    he: אנונה מוקדמת
+  back:
+    en: An annuity where payments are at the *start* of each period (rent). PV = ordinary annuity formula × (1 + r).
+    he: אנונה שבה התשלומים בתחילת כל תקופה (שכר דירה). PV = נוסחת אנונה רגילה × (1 + r).
+- front:
+    en: Perpetuity
+    he: אנונה צמיתה
+  back:
+    en: 'An annuity that pays forever. PV = C / r. Gordon growth: C / (r − g) when payments grow at rate g.'
+    he: 'אנונה שמשלמת לנצח. PV = C / r. מודל גורדון: C / (r − g) כשהתשלומים צומחים בקצב g.'
+- front:
+    en: Continuous compounding
+    he: ריבית דריבית רציפה
+  back:
+    en: Interest credited continuously. FV = PV × eʳⁿ. Used in option pricing.
+    he: ריבית נצברת ברצף. FV = PV × eʳⁿ. בשימוש בתמחור אופציות.
+- front:
+    en: Rule of 72
+    he: כלל ה-72
+  back:
+    en: 'Quick estimate: doubling time ≈ 72/r%. At 8%, money doubles in ~9 years.'
+    he: 'אומדן מהיר: זמן הכפלה ≈ 72/r%. ב-8%, הכסף מוכפל בכ-9 שנים.'
+- front:
+    en: Amortization
+    he: סילוקין / אמורטיזציה
+  back:
+    en: >-
+      The gradual paydown of a loan via equal payments. Each splits into interest (on the remaining balance) and
+      principal.
+    he: סילוק הדרגתי של הלוואה באמצעות תשלומים שווים. כל אחד מתחלק לריבית (על היתרה שנותרה) וקרן.
+- front: NPV
+  back:
+    en: Net Present Value — sum of discounted cash flows. Positive ⇒ accept project.
+    he: ערך נוכחי נקי — סכום של תזרימים מהוונים. חיובי ⇒ לקבל את הפרויקט.
+- front: IRR
+  back:
+    en: Internal Rate of Return — the discount rate at which NPV = 0. Accept if IRR > hurdle rate.
+    he: תשואה פנימית — שיעור ההיוון שבו NPV = 0. לקבל אם IRR > ריבית סף.
+- front:
+    en: Discount rate
+    he: שיעור היוון
+  back:
+    en: >-
+      The required rate of return — what your money could otherwise earn at similar risk. Used to bring future cash to
+      today.
+    he: התשואה הנדרשת — מה הכסף שלכם יכול להרוויח אחרת בסיכון דומה. משמש להבאת מזומן עתידי להיום.
+- front:
+    en: Hurdle rate
+    he: ריבית סף
+  back:
+    en: The minimum return a project must clear to be accepted. Usually equals the cost of capital.
+    he: התשואה המינימלית שפרויקט חייב לעבור כדי להתקבל. בדרך כלל שווה לעלות ההון.
+- front:
+    en: Inflation (π)
+    he: אינפלציה (π)
+  back:
+    en: The rate at which prices rise. In Israel, measured by the מדד (CPI). BoI targets 1–3%/yr.
+    he: הקצב שבו המחירים עולים. בישראל, נמדד על ידי המדד. בנק ישראל מכוון ל-1–3% בשנה.
+- front:
+    en: Nominal rate
+    he: ריבית נומינלית
+  back:
+    en: The headline interest rate, before adjusting for inflation.
+    he: הריבית הכותרתית, לפני התאמה לאינפלציה.
+- front:
+    en: Real rate
+    he: ריבית ריאלית
+  back:
+    en: 'The rate after stripping out inflation. Fisher: (1 + r_real) = (1 + r_nom) / (1 + π). Approx: r_nom − π.'
+    he: 'הריבית לאחר ניכוי האינפלציה. פישר: (1 + r_real) = (1 + r_nom) / (1 + π). קירוב: r_nom − π.'
+- front:
+    en: Galil bond
+    he: גליל
+  back:
+    en: Israeli government bond with principal & coupons indexed to the מדד — yields are real.
+    he: אג״ח ממשלתית ישראלית שהקרן והקופונים שלה צמודים למדד — התשואות ריאליות.
+- front:
+    en: Shahar bond
+    he: שחר
+  back:
+    en: Israeli government bond with fixed nominal coupons — no inflation linkage.
+    he: אג״ח ממשלתית ישראלית עם קופונים נומינליים קבועים — ללא הצמדה למדד.

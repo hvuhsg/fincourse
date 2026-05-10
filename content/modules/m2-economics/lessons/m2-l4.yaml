@@ -1,0 +1,38 @@
+id: m2-l4
+title: Monetary policy & rate transmission
+duration: 8
+cards:
+  - type: intro
+    emoji: 🏛️
+    title: The Bank of Israel's lever
+    body: >-
+      The policy rate is the BoI's primary tool. A 25 bp move ripples through bonds, equities, and FX in predictable
+      ways.
+  - type: interactive
+    widget: RateCutTransmission
+    title: Walk the rate-cut chain
+  - type: concept
+    title: IS-LM in one breath
+    body: >-
+      IS curve: goods market equilibrium (Y, r). LM curve: money market equilibrium. Their intersection is short-run
+      equilibrium. Monetary easing shifts LM right ⇒ lower r, higher Y.
+    callout:
+      title: Long run
+      body: In the long run, monetary policy affects price level not output (the classical dichotomy).
+  - type: concept
+    title: Fiscal policy
+    body: >-
+      Government spending G and taxes T affect AD directly. Deficit-financed spending raises AD; the multiplier
+      amplifies it via consumption.
+    formula: Spending multiplier  =  1 / (1 − MPC)
+  - type: check
+    q:
+      type: mc
+      question: BoI raises rates by 50 bp to fight inflation. Most likely short-run effect on the shekel?
+      choices:
+        - ILS weakens
+        - ILS strengthens
+        - No effect
+        - Random
+      correct: 1
+      explanation: Higher yields attract foreign capital → ILS appreciates (in the short run, all else equal).

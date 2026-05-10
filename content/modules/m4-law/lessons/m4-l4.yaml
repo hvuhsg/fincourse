@@ -1,0 +1,37 @@
+id: m4-l4
+title: Prospectus, public offerings & enforcement
+duration: 8
+cards:
+  - type: intro
+    emoji: 📜
+    title: How securities reach the public
+    body: Public offerings require a prospectus approved by the ISA. Exempt offerings have strict numerical limits.
+  - type: concept
+    title: Public offering — needs a prospectus
+    body: >-
+      Offering to >35 investors in 12 months, OR through public means (advertising), triggers prospectus requirements.
+      The prospectus must disclose risks, financials, and management.
+    callout:
+      title: 35-investor exemption
+      body: >-
+        A "private placement" up to 35 non-qualified investors, plus unlimited "qualified investors" (institutionals,
+        ultra-HNW), is exempt.
+  - type: concept
+    title: Civil & criminal sanctions
+    body: >-
+      ISA can impose administrative fines, suspend, or revoke licenses. Serious breaches (insider trading, fraud, false
+      prospectus) are criminal.
+    formula: Civil ≠ criminal. ISA can pursue both in parallel.
+  - type: check
+    q:
+      type: mc
+      question: A start-up offers shares to 50 angel investors via WhatsApp. Which is true?
+      choices:
+        - Allowed — it's private
+        - Triggers public-offering rules; needs a prospectus or qualifies for an exemption
+        - Illegal regardless
+        - No regulation applies until ₪10M raised
+      correct: 1
+      explanation: >-
+        Above the 35-investor threshold (and broad solicitation) triggers prospectus rules unless offered exclusively to
+        qualified investors.

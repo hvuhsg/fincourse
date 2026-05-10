@@ -1,0 +1,82 @@
+questions:
+  - type: mc
+    question: 'Demand is "inelastic" when:'
+    choices:
+      - Quantity responds a lot to price
+      - Quantity barely responds to price
+      - Price equals marginal cost
+      - Demand curve slopes upward
+    correct: 1
+    explanation: 'Inelastic |ε| < 1: small %ΔQ relative to %ΔP. Cigarettes, insulin.'
+  - type: mc
+    question: 'In a perfectly competitive market, in long-run equilibrium, firms earn:'
+    choices:
+      - Monopoly profit
+      - Zero economic profit
+      - Negative accounting profit
+      - Positive economic profit
+    correct: 1
+    explanation: Free entry/exit drives economic profit to zero. Firms still earn a normal accounting return.
+  - type: mc
+    question: 'BoI cuts the policy rate. Bond prices typically:'
+    choices:
+      - Fall
+      - Stay flat
+      - Rise
+      - Become more volatile only
+    correct: 2
+    explanation: Lower yields ⇒ higher prices for existing bonds. Long-duration bonds rise the most.
+  - type: mc
+    question: 'A consumer''s MPC is 0.7. The spending multiplier is:'
+    choices:
+      - '1.4'
+      - '2.3'
+      - '3.3'
+      - '7'
+    correct: 2
+    explanation: 1 / (1 − 0.7) = 1 / 0.3 ≈ 3.33.
+  - type: mc
+    question: 'Inflation in Israel is running at 6%. The BoI is most likely to:'
+    choices:
+      - Cut the policy rate
+      - Hold the rate
+      - Raise the policy rate
+      - Print money to support growth
+    correct: 2
+    explanation: Above the 1–3% target band ⇒ tighten by raising rates. (Subject to growth/unemployment context.)
+  - type: mc
+    question: Which is most consistent with stagflation?
+    choices:
+      - Low inflation + high unemployment
+      - Low inflation + low unemployment
+      - High inflation + high unemployment
+      - High inflation + low unemployment
+    correct: 2
+    explanation: 'Stagflation = stagnation + inflation. Difficult for central banks: easing fights one, hurts the other.'
+  - type: mc
+    question: 'A "complement" to coffee is most likely:'
+    choices:
+      - Tea
+      - Sugar
+      - Wine
+      - Soap
+    correct: 1
+    explanation: 'Complement: consumed together. Sugar with coffee. Tea is a substitute.'
+  - type: mc
+    question: The shekel weakens against the dollar. Which Israeli sector benefits the most?
+    choices:
+      - Importers of consumer goods
+      - Exporters and tourism
+      - Domestic restaurants
+      - Bond investors
+    correct: 1
+    explanation: Cheaper ILS makes Israeli exports & tourism more competitive abroad.
+  - type: mc
+    question: Which is NOT counted in GDP?
+    choices:
+      - New car sold
+      - Used car resold between individuals
+      - Hairdresser service
+      - Software subscription
+    correct: 1
+    explanation: Used-good resales are excluded — value was counted at first sale. Only new production counts.

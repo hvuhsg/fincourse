@@ -1,0 +1,35 @@
+id: m1-l4
+title: Hypothesis testing & regression
+duration: 10
+cards:
+  - type: intro
+    emoji: 🧪
+    title: Hypothesis testing
+    body: You suspect something. Test it.
+  - type: concept
+    title: The setup
+    bullets:
+      - 'H₀: status quo (e.g., μ = 0)'
+      - 'H₁: alternative (μ ≠ 0)'
+      - 'α: tolerance for false rejection (typically 5%)'
+      - 'p-value: probability of seeing this data if H₀ true'
+    callout:
+      title: Decision rule
+      body: If p < α, reject H₀. Otherwise, "fail to reject" — never "accept" H₀.
+  - type: concept
+    title: Linear regression
+    formula: y  =  α + β·x + ε
+    body: >-
+      β is the slope: how much y moves when x moves by 1. R² is the share of variance explained by the model. In CAPM, β
+      is exactly this slope of stock vs. market returns.
+  - type: check
+    q:
+      type: mc
+      question: A regression of stock returns on market returns gives β = 1.3, R² = 0.55. Interpretation?
+      choices:
+        - 55% of stock's variance is explained by the market; stock moves 1.3% per 1% market move
+        - Stock has 55% probability of beating the market
+        - Stock returns are 55% of market returns; β is the intercept
+        - R² is the volatility of the stock
+      correct: 0
+      explanation: β = sensitivity (slope), R² = share of variance explained. Idiosyncratic risk = 1 − R² = 45%.

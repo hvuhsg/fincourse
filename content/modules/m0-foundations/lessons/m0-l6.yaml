@@ -1,0 +1,182 @@
+id: m0-l6
+title:
+  en: NPV, IRR & picking projects
+  he: NPV, IRR ובחירת פרויקטים
+duration: 10
+cards:
+  - type: intro
+    emoji: 🧮
+    title:
+      en: How do you decide if something is worth it?
+      he: איך מחליטים אם משהו שווה?
+    body:
+      en: >-
+        Buying a machine. Launching a product. Investing in a fund. They all share a structure: pay something now,
+        receive cash flows later. NPV and IRR are the two tools advisors use to compare them on equal footing.
+      he: >-
+        לקנות מכונה. להשיק מוצר. להשקיע בקרן. לכולם יש מבנה משותף: לשלם משהו עכשיו, לקבל תזרימים מאוחר יותר. NPV ו-IRR
+        הם שני הכלים שיועצים משתמשים בהם להשוואה בסיס שווה.
+  - type: concept
+    eyebrow:
+      en: Term — discount rate
+      he: מושג — שיעור היוון
+    title:
+      en: 'Discount rate: your cost of capital'
+      he: 'שיעור היוון: עלות ההון'
+    body:
+      en: >-
+        The discount rate is what your money could *otherwise* earn at similar risk. If you can get 7% in an index fund
+        of similar risk, then 7% is the bar a project has to clear. Sometimes called the 'required rate of return' or
+        'hurdle rate.'
+      he: >-
+        שיעור ההיוון הוא מה שהכסף שלכם היה יכול להרוויח אחרת בסיכון דומה. אם ניתן לקבל 7% בקרן מחקה בסיכון דומה, אז 7%
+        הוא הרף שפרויקט צריך לעבור. נקרא לעיתים "תשואה נדרשת" או "ריבית סף" (hurdle rate).
+    callout:
+      title:
+        en: Why it's r in our formulas
+        he: למה זה r בנוסחאות
+      body:
+        en: >-
+          r is the discount rate. Higher r = future cash is worth less today. Lower r = future cash is worth more today.
+          The choice of r often matters more than any other input.
+        he: >-
+          r הוא שיעור ההיוון. r גבוה יותר = כסף עתידי שווה פחות היום. r נמוך יותר = כסף עתידי שווה יותר היום. הבחירה של
+          r לעיתים חשובה יותר מכל קלט אחר.
+  - type: concept
+    eyebrow:
+      en: Term — NPV
+      he: מושג — NPV (ערך נוכחי נקי)
+    title:
+      en: 'NPV: net present value'
+      he: 'NPV: ערך נוכחי נקי'
+    body:
+      en: >-
+        Take every cash flow (positive and negative), discount each to today, sum them up. The sum is the NPV. If NPV >
+        0, the project earns more than your discount rate ⇒ accept. If NPV < 0, you would do better elsewhere ⇒ reject.
+      he: >-
+        לוקחים כל תזרים (חיובי ושלילי), מהוונים כל אחד להיום, מסכמים. הסכום הוא ה-NPV. אם NPV > 0, הפרויקט מרוויח יותר
+        משיעור ההיוון ⇒ לקבל. אם NPV < 0, עדיף במקום אחר ⇒ לדחות.
+    formula: NPV  =  Σ  CFₜ / (1 + r)ᵗ
+  - type: concept
+    eyebrow:
+      en: Term — IRR
+      he: מושג — IRR (תשואה פנימית)
+    title:
+      en: 'IRR: internal rate of return'
+      he: 'IRR: תשואה פנימית'
+    body:
+      en: >-
+        IRR is the discount rate at which NPV equals exactly zero — the break-even rate. Compare it to your hurdle rate:
+        IRR > hurdle ⇒ accept. IRR < hurdle ⇒ reject.
+      he: >-
+        IRR הוא שיעור ההיוון שבו NPV שווה בדיוק לאפס — ריבית האיזון. משווים לריבית הסף: IRR > סף ⇒ לקבל. IRR < סף ⇒
+        לדחות.
+    gold:
+      title:
+        en: NPV vs IRR — which to use
+        he: NPV מול IRR — באיזה להשתמש
+      body:
+        en: >-
+          NPV is a cleaner decision tool because it tells you *how many shekels* of value the project adds. IRR is
+          intuitive (a single percentage) but breaks down with non-conventional cash flows (multiple sign changes ⇒
+          multiple IRRs). Use NPV when in doubt.
+        he: >-
+          NPV הוא כלי החלטה נקי יותר כי הוא אומר כמה שקלים של ערך הפרויקט מוסיף. IRR אינטואיטיבי (אחוז יחיד) אבל נשבר עם
+          תזרימים לא רגילים (מספר שינויי סימן ⇒ מספר IRRים). בספק — השתמשו ב-NPV.
+  - type: interactive
+    widget: NPVExplorer
+    title:
+      en: Try a project
+      he: נסו פרויקט
+  - type: example
+    title:
+      en: 'Story: a small bakery'
+      he: 'סיפור: מאפייה קטנה'
+    problem:
+      en: >-
+        Noa is opening a bakery. The oven costs ₪200,000 today. She estimates ₪60,000 in net cash flow each year for 5
+        years. Her discount rate is 10% (what she could earn elsewhere at similar risk). Should she invest?
+      he: >-
+        נועה פותחת מאפייה. התנור עולה ₪200,000 היום. היא מעריכה ₪60,000 תזרים נטו בכל שנה למשך 5 שנים. שיעור ההיוון שלה
+        10% (מה שתוכל להרוויח אחרת בסיכון דומה). האם כדאי להשקיע?
+    steps:
+      - label:
+          en: Cash flows
+          he: תזרימים
+        body:
+          en: 'Year 0: −200,000. Years 1–5: +60,000 each.'
+          he: 'שנה 0: −200,000. שנים 1–5: +60,000 כל אחת.'
+      - label:
+          en: Annuity PV at 10%
+          he: PV של אנונה ב-10%
+        body:
+          en: PV of inflows = 60,000 × [1 − 1.10⁻⁵] / 0.10
+          he: PV של ההכנסות = 60,000 × [1 − 1.10⁻⁵] / 0.10
+        formula: PV ≈ 60,000 × 3.7908 = ₪227,447
+      - label:
+          en: NPV
+          he: NPV
+        body:
+          en: NPV = 227,447 − 200,000
+          he: NPV = 227,447 − 200,000
+        formula: NPV ≈ +₪27,447
+      - label:
+          en: IRR
+          he: IRR
+        body:
+          en: Solving NPV = 0 numerically gives IRR ≈ 15.2%. That is comfortably above the 10% hurdle.
+          he: פתרון NPV = 0 נומרית נותן IRR ≈ 15.2%. זה גבוה בנוחות מסף ה-10%.
+      - label:
+          en: Decision
+          he: החלטה
+        body:
+          en: >-
+            NPV is positive and IRR beats the hurdle. The math says: open the bakery. (Noa still has to think about the
+            qualitative side — competition, time commitment, exit options — but the financial gate is cleared.)
+          he: >-
+            ה-NPV חיובי וה-IRR מנצח את הסף. המתמטיקה אומרת: לפתוח את המאפייה. (נועה עדיין צריכה לחשוב על הצד האיכותי —
+            תחרות, התחייבות זמן, אופציות יציאה — אבל השער הפיננסי נפתח.)
+    answer:
+      en: NPV ≈ +₪27,447   ·   IRR ≈ 15.2%   ·   Accept
+      he: NPV ≈ +₪27,447   ·   IRR ≈ 15.2%   ·   קבל
+  - type: numericPractice
+    title:
+      en: Quick NPV
+      he: NPV מהיר
+    body:
+      en: >-
+        Cash flows: −1,000 today, then +400 per year for 4 years. Discount rate = 8%. What is NPV? (Round to nearest
+        integer.)
+      he: 'תזרימים: −1,000 היום, ואז +400 לשנה למשך 4 שנים. שיעור היוון = 8%. מהו NPV? (לעגל למספר השלם הקרוב.)'
+    label:
+      en: NPV
+      he: NPV
+    answer: 325
+    tolerance: 5
+    hint:
+      en: PV of 400/yr 4-yr annuity at 8% = 400 × 3.3121 ≈ 1,324.84. Less the 1,000 outflow.
+      he: PV של אנונה 400 לשנה ל-4 שנים ב-8% = 400 × 3.3121 ≈ 1,324.84. בניכוי היציאה של 1,000.
+    prefix: ₪
+  - type: check
+    q:
+      type: mc
+      question:
+        en: 'You compute IRR = 11% on a project. Your hurdle rate is 12%. NPV at 12% will be:'
+        he: 'חישבתם IRR = 11% על פרויקט. ריבית הסף שלכם 12%. NPV ב-12% יהיה:'
+      choices:
+        - en: Exactly zero
+          he: בדיוק אפס
+        - en: Positive — IRR > 0 means accept
+          he: חיובי — IRR > 0 אומר לקבל
+        - en: Negative — IRR is below hurdle
+          he: שלילי — IRR מתחת לסף
+        - en: Cannot say without more information
+          he: לא ניתן לקבוע ללא מידע נוסף
+      correct: 2
+      explanation:
+        en: >-
+          IRR is the rate at which NPV = 0. At a *higher* rate (12% > 11% IRR), the same cash flows are discounted more
+          heavily, so NPV becomes negative. Reject.
+        he: >-
+          IRR הוא הריבית שבה NPV = 0. בריבית גבוהה יותר (12% > IRR של 11%), אותם תזרימים מהוונים בחומרה גדולה יותר, אז
+          NPV הופך שלילי. לדחות.

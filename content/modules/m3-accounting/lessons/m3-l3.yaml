@@ -1,0 +1,47 @@
+id: m3-l3
+title: Accruals & key principles
+duration: 6
+cards:
+  - type: intro
+    emoji: 📅
+    title: Accrual vs. cash
+    body: >-
+      Accrual recognizes revenue when earned, expense when incurred — not when cash moves. This is the heart of
+      IFRS/GAAP.
+  - type: table
+    title: Common accrual entries
+    headers:
+      - Situation
+      - Cash effect
+      - Accrual effect
+    rows:
+      - - Sell on credit (₪100)
+        - No cash yet
+        - Revenue +100, AR +100
+      - - Receive prepaid rent (₪60)
+        - Cash +60
+        - Liability (deferred rev) +60, no rev yet
+      - - Use up insurance prepaid
+        - No cash now
+        - Insurance exp ↑, prepaid asset ↓
+      - - Wages owed but unpaid
+        - No cash now
+        - Wage exp ↑, accrued wages liab ↑
+  - type: concept
+    title: Matching principle
+    body: >-
+      Match expenses to the revenues they help generate. COGS recognized in the same period as the sale, even if
+      inventory was bought earlier.
+  - type: check
+    q:
+      type: mc
+      question: 'Company invoices ₪10,000 in December but the customer pays in January. Under accrual accounting:'
+      choices:
+        - Revenue in January, AR in December
+        - Revenue in December, AR in December until cash arrives
+        - No entry until cash arrives
+        - Revenue is split equally across both months
+      correct: 1
+      explanation: >-
+        Earned in December ⇒ revenue in December. Cash hasn't come ⇒ recognize AR. AR clears when cash arrives in
+        January.

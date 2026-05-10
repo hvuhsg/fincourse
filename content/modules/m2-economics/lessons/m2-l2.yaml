@@ -1,0 +1,51 @@
+id: m2-l2
+title: Market structures
+duration: 8
+cards:
+  - type: intro
+    emoji: 🏪
+    title: Four canonical structures
+    body: Real markets sit on a spectrum from many-tiny-firms to one-firm-only.
+  - type: table
+    title: Compare and contrast
+    headers:
+      - Structure
+      - '# Firms'
+      - Pricing power
+      - Examples
+    rows:
+      - - Perfect competition
+        - Many
+        - None — price taker
+        - Wheat, FX market
+      - - Monopolistic competition
+        - Many
+        - Some — differentiated products
+        - Restaurants
+      - - Oligopoly
+        - Few
+        - Significant — strategic
+        - Israeli banks, telecoms
+      - - Monopoly
+        - One
+        - Full
+        - Mekorot (water), regulated utilities
+  - type: concept
+    title: Game theory & Nash equilibrium
+    body: >-
+      Nash: a strategy where no player can improve by changing alone. Cartels are unstable because deviating is
+      individually rational — the prisoner's dilemma.
+    callout:
+      title: Why this matters
+      body: Israeli oligopoly markets (telecom, banking) often see soft-coordination ending in regulatory action.
+  - type: check
+    q:
+      type: mc
+      question: 'A Nash equilibrium is best described as:'
+      choices:
+        - The outcome that maximizes total social welfare
+        - A state where no player benefits from unilaterally changing strategy
+        - The minimum price firms can charge
+        - A government-imposed price ceiling
+      correct: 1
+      explanation: 'Nash: each player''s strategy is a best response given the others'' strategies.'

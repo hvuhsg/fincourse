@@ -1,0 +1,173 @@
+id: m0-l5
+title:
+  en: Loans & mortgages — annuities in disguise
+  he: הלוואות ומשכנתאות — אנונות בתחפושת
+duration: 10
+cards:
+  - type: intro
+    emoji: 🏠
+    title:
+      en: A loan is just an annuity
+      he: הלוואה היא בסך הכל אנונה
+    body:
+      en: >-
+        When you take a loan, the bank gives you a lump sum today. In exchange, you pay them an annuity. That's it —
+        same math, just from the bank's perspective.
+      he: >-
+        כשלוקחים הלוואה, הבנק נותן סכום חד-פעמי היום. בתמורה, משלמים לו אנונה. זה הכל — אותה מתמטיקה, פשוט מנקודת המבט
+        של הבנק.
+  - type: concept
+    eyebrow:
+      en: Term — amortization
+      he: מושג — סילוקין / לוח אמורטיזציה
+    title:
+      en: 'Amortization: the gradual paydown'
+      he: 'סילוקין: תשלום הדרגתי של החוב'
+    body:
+      en: >-
+        Each monthly payment has two parts: a slice of *interest* (charged on the remaining balance) and a slice of
+        *principal* (which actually reduces what you owe). Early on, almost all of your payment is interest. By the end,
+        almost all of it is principal. This is amortization.
+      he: >-
+        בכל תשלום חודשי שני חלקים: חלק של ריבית (נגבה על היתרה שנותרה) וחלק של קרן (שמפחית את החוב). בתחילה, כמעט כל
+        התשלום הולך לריבית. לקראת הסוף, כמעט כולו הולך לקרן. זוהי אמורטיזציה.
+    callout:
+      title:
+        en: Why advisors care
+        he: למה זה חשוב ליועצים
+      body:
+        en: >-
+          Clients are shocked the first time they see how little of their early payments goes to principal. Setting that
+          expectation is part of the job.
+        he: לקוחות נדהמים בפעם הראשונה שהם רואים כמה מעט מהתשלומים הראשונים הולך לקרן. ניהול הציפייה הזו הוא חלק מהעבודה.
+  - type: concept
+    title:
+      en: The payment formula
+      he: נוסחת התשלום
+    body:
+      en: 'Solve PV = C × [1 − (1+r)⁻ⁿ] / r for C, with r and n in *months*:'
+      he: 'פתרו עבור C במשוואה PV = C × [1 − (1+r)⁻ⁿ] / r, כש-r ו-n בחודשים:'
+    formula: C  =  PV · r / [1 − (1 + r)⁻ⁿ]
+    gold:
+      title:
+        en: Excel shortcut
+        he: קיצור Excel
+      body:
+        en: >-
+          =PMT(rate/12, years*12, -loan) returns the monthly payment. The negative sign on the loan is the cash-flow
+          convention (money out = positive payment to you).
+        he: >-
+          =PMT(rate/12, years*12, -loan) מחזיר את התשלום החודשי. הסימן השלילי על ההלוואה הוא קונבנציית התזרים (כסף יוצא
+          = תשלום חיובי כלפיכם).
+  - type: interactive
+    widget: AmortizationViewer
+    title:
+      en: See where your payment goes
+      he: ראו לאן הולך התשלום שלכם
+  - type: example
+    title:
+      en: 'Story: Tel Aviv apartment'
+      he: 'סיפור: דירה בתל אביב'
+    problem:
+      en: >-
+        You buy a ₪2.5M apartment in Ramat Gan. You put ₪500k down, and take a ₪2M mortgage at 4.5% nominal for 25 years
+        (monthly payments). What's the monthly payment, and how much total interest do you pay over the life of the
+        loan?
+      he: >-
+        אתם קונים דירה ב-₪2.5M ברמת גן. ההון העצמי שלכם ₪500k, ולוקחים משכנתא של ₪2M ב-4.5% נומינלי ל-25 שנה (תשלומים
+        חודשיים). מהו התשלום החודשי, וכמה ריבית כוללת תשלמו לאורך חיי ההלוואה?
+    steps:
+      - label:
+          en: Set up
+          he: התנאים
+        body:
+          en: PV = ₪2,000,000, monthly r = 4.5%/12 = 0.375%, n = 25 × 12 = 300 months.
+          he: PV = ₪2,000,000, ריבית חודשית r = 4.5%/12 = 0.375%, n = 25 × 12 = 300 חודשים.
+      - label:
+          en: Apply PMT
+          he: יישום PMT
+        body:
+          en: C = 2,000,000 × 0.00375 / (1 − 1.00375⁻³⁰⁰)
+          he: C = 2,000,000 × 0.00375 / (1 − 1.00375⁻³⁰⁰)
+        formula: C ≈ ₪11,117 / month
+      - label:
+          en: Total interest
+          he: סך ריבית
+        body:
+          en: 'Total paid = 11,117 × 300 = ₪3,335,100. Subtract the ₪2M principal:'
+          he: 'סך ששולם = 11,117 × 300 = ₪3,335,100. מחסירים את הקרן של ₪2M:'
+        formula: Interest ≈ ₪1,335,100
+      - label:
+          en: Reality check
+          he: מבחן המציאות
+        body:
+          en: >-
+            You will pay ~₪1.3M in interest over 25 years on top of repaying the ₪2M. The bank earns more than half the
+            principal.
+          he: תשלמו כ-₪1.3M בריבית במהלך 25 שנה, בנוסף להחזר ה-₪2M. הבנק מרוויח יותר מחצי מהקרן.
+    answer:
+      en: Monthly ≈ ₪11,117   ·   Total interest ≈ ₪1,335,100
+      he: חודשי ≈ ₪11,117   ·   סך ריבית ≈ ₪1,335,100
+  - type: concept
+    eyebrow:
+      en: Term — APR vs EAR (revisited)
+      he: מושג — APR מול EAR (סקירה)
+    title:
+      en: In Israel, banks quote nominal annual rates
+      he: בישראל, בנקים מצטטים ריבית נומינלית שנתית
+    body:
+      en: >-
+        Israeli mortgages quote a "nominal annual rate" (ריבית נומינלית שנתית), and divide by 12 for the monthly rate.
+        The effective annual rate is slightly higher because of compounding. The exam tests whether you keep the
+        conventions straight.
+      he: >-
+        משכנתאות בישראל מצוטטות בריבית נומינלית שנתית, ומחלקים ב-12 לקבלת הריבית החודשית. הריבית האפקטיבית השנתית גבוהה
+        מעט יותר בגלל ריבית דריבית. המבחן בודק אם אתם שומרים על הקונבנציות.
+    warn:
+      title:
+        en: Common mistake
+        he: טעות נפוצה
+      body:
+        en: >-
+          Plugging the *annual* rate into a monthly amortization formula. Always divide by 12 if your payments are
+          monthly.
+        he: הצבת הריבית השנתית בנוסחת אמורטיזציה חודשית. תמיד תחלקו ב-12 אם התשלומים חודשיים.
+  - type: numericPractice
+    title:
+      en: 'Quick: a small loan'
+      he: 'מהיר: הלוואה קטנה'
+    body:
+      en: A ₪100,000 personal loan, 5 years, 6% nominal annual, monthly payments. What is the monthly payment?
+      he: הלוואה אישית של ₪100,000, ל-5 שנים, 6% שנתי נומינלי, תשלומים חודשיים. מהו התשלום החודשי?
+    label:
+      en: Monthly
+      he: חודשי
+    answer: 1933.28
+    tolerance: 2
+    hint:
+      en: C = 100,000 × (0.06/12) / [1 − (1+0.06/12)⁻⁶⁰]
+      he: C = 100,000 × (0.06/12) / [1 − (1+0.06/12)⁻⁶⁰]
+    prefix: ₪
+  - type: check
+    q:
+      type: mc
+      question:
+        en: In year 1 of a 25-year mortgage, why does so little of your payment go to principal?
+        he: בשנה הראשונה של משכנתא ל-25 שנה, למה כל כך מעט מהתשלום הולך לקרן?
+      choices:
+        - en: The bank charges a setup fee in the first year.
+          he: הבנק גובה דמי הקמה בשנה הראשונה.
+        - en: Interest is calculated on the (almost-full) outstanding balance, leaving little room for principal.
+          he: הריבית מחושבת על היתרה (כמעט המלאה), ומשאירה מעט מקום לקרן.
+        - en: The first-year payment is intentionally smaller than later payments.
+          he: התשלום בשנה הראשונה קטן בכוונה מהתשלומים מאוחר יותר.
+        - en: Israeli law requires interest-only payments in year 1.
+          he: החוק בישראל מחייב תשלומי ריבית בלבד בשנה הראשונה.
+      correct: 1
+      explanation:
+        en: >-
+          Each month: interest = balance × monthly rate. The balance is huge in year 1, so interest eats most of your
+          payment. As balance drops, interest drops, and more of each payment becomes principal.
+        he: >-
+          בכל חודש: ריבית = יתרה × ריבית חודשית. היתרה ענקית בשנה הראשונה, אז הריבית בולעת את רוב התשלום. ככל שהיתרה
+          יורדת, הריבית יורדת, ויותר מכל תשלום הופך לקרן.

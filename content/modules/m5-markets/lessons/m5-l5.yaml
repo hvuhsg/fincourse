@@ -1,0 +1,37 @@
+id: m5-l5
+title: Modern Portfolio Theory
+duration: 10
+cards:
+  - type: intro
+    emoji: 🎯
+    title: Why diversification works
+    body: You're not paid for diversifiable risk. The market only compensates systematic (β) risk.
+  - type: concept
+    title: Two-asset variance
+    formula: σ_p²  =  w₁²σ₁²  +  w₂²σ₂²  +  2w₁w₂ρσ₁σ₂
+    body: Lower correlation ρ ⇒ lower portfolio variance for the same expected return. The free lunch.
+  - type: interactive
+    widget: EfficientFrontier
+    title: Plot the efficient frontier
+  - type: concept
+    title: CAPM & SML
+    body: >-
+      CAPM: E(R) = Rf + β·(E(Rm) − Rf). The Security Market Line plots expected return vs. β. Stocks above SML are
+      "undervalued"; below = overvalued.
+  - type: concept
+    title: Sharpe vs. Treynor
+    bullets:
+      - Sharpe = (R − Rf) / σ — total-risk-adjusted
+      - Treynor = (R − Rf) / β — systematic-risk-adjusted
+      - Use Sharpe for standalone funds; Treynor when adding to a diversified portfolio
+  - type: check
+    q:
+      type: mc
+      question: 'Two stocks: σ_A = σ_B = 20%, ρ = −1, equal weights. Portfolio σ?'
+      choices:
+        - 0%
+        - 10%
+        - 20%
+        - 40%
+      correct: 0
+      explanation: Perfect negative correlation lets you fully hedge. σ_p = |w₁σ₁ − w₂σ₂| = 0.

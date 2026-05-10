@@ -1,0 +1,32 @@
+id: m6-l4
+title: Performance attribution
+duration: 8
+cards:
+  - type: intro
+    emoji: 🎯
+    title: Why did we beat (or lag) the benchmark?
+    body: Attribution decomposes performance into asset allocation effects and security selection effects.
+  - type: concept
+    title: Brinson decomposition
+    bullets:
+      - Allocation effect — over/underweight asset classes vs. benchmark
+      - Selection effect — picking better/worse securities within each class
+      - Interaction effect — interplay of the two
+  - type: concept
+    title: Risk-adjusted measures
+    bullets:
+      - Sharpe — total-risk-adjusted
+      - Treynor — systematic-risk-adjusted
+      - Information ratio — active return / tracking error
+      - Jensen's α — actual return − CAPM-predicted return
+  - type: check
+    q:
+      type: mc
+      question: Active return is +200 bp; tracking error is 400 bp. Information ratio?
+      choices:
+        - '0.20'
+        - '0.25'
+        - '0.50'
+        - '2.00'
+      correct: 2
+      explanation: IR = active return / TE = 2% / 4% = 0.5. Above 0.5 is solid; > 1.0 is exceptional.

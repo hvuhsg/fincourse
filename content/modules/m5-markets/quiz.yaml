@@ -1,0 +1,115 @@
+questions:
+  - type: mc
+    question: 'A 10-year zero-coupon bond at YTM 5% has a price closest to (face = 100):'
+    choices:
+      - '50.00'
+      - '61.39'
+      - '78.35'
+      - '95.24'
+    correct: 1
+    explanation: 100 / 1.05^10 = 100 / 1.6289 = 61.39.
+  - type: mc
+    question: Yields rise sharply. Which bond suffers the biggest price drop?
+    choices:
+      - 1-yr T-bill
+      - 5-yr corporate
+      - 10-yr fixed coupon
+      - 30-yr zero-coupon
+    correct: 3
+    explanation: Longer duration ⇒ bigger sensitivity. 30-yr zero has highest duration.
+  - type: numeric
+    question: A stock pays D₁ = ₪4, grows g = 5%, required return r = 12%. Fair price (Gordon)?
+    answer: 57.14
+    tolerance: 0.5
+    prefix: ₪
+    explanation: P = 4 / (0.12 − 0.05) = 4 / 0.07 = 57.14.
+  - type: mc
+    question: 'Stock S = ₪100, call strike ₪95 trades at ₪8. The call''s time value is:'
+    choices:
+      - ₪3
+      - ₪5
+      - ₪8
+      - ₪13
+    correct: 0
+    explanation: Intrinsic = max(100 − 95, 0) = 5. Time value = 8 − 5 = ₪3.
+  - type: mc
+    question: 'Spot ₪50, 1-yr risk-free 4%. The fair 1-year forward price (no dividends) is:'
+    choices:
+      - ₪48
+      - ₪50
+      - ₪52
+      - ₪54
+    correct: 2
+    explanation: F = 50 × 1.04 = ₪52.
+  - type: mc
+    question: 'Put-call parity: C = ₪7, S = ₪100, K = ₪100, e⁻ʳᵗ = 0.96. P ≈'
+    choices:
+      - ₪3
+      - ₪4
+      - ₪7
+      - ₪11
+    correct: 0
+    explanation: P = C − S + K·e⁻ʳᵗ = 7 − 100 + 96 = 3.
+  - type: mc
+    question: A portfolio of two assets with σ_A = σ_B = 20% and ρ = 0, equal weights. Portfolio σ ≈
+    choices:
+      - 10%
+      - 14.1%
+      - 20%
+      - 28.3%
+    correct: 1
+    explanation: σ²_p = 0.5²·0.04 + 0.5²·0.04 + 0 = 0.02. σ ≈ 14.14%.
+  - type: mc
+    question: 'CAPM: Rf = 3%, β = 1.2, market risk premium 6%. Required return is:'
+    choices:
+      - 7.2%
+      - 9.0%
+      - 10.2%
+      - 12.0%
+    correct: 2
+    explanation: 3% + 1.2 × 6% = 10.2%.
+  - type: mc
+    question: 'A bond paying CPI + 1% real, principal indexed to CPI is most like a:'
+    choices:
+      - Shahar (nominal)
+      - Galil (CPI-linked)
+      - T-bill
+      - Floating-rate corporate
+    correct: 1
+    explanation: Galil = CPI-linked Israeli government bond. Pays a real coupon over inflation.
+  - type: mc
+    question: 'Sharpe ratio is most appropriate for evaluating:'
+    choices:
+      - A single new addition to a well-diversified portfolio
+      - A standalone investment's total risk-adjusted performance
+      - Forward contract returns
+      - Insider trading detection
+    correct: 1
+    explanation: Sharpe uses total risk (σ). Use Treynor for additions to diversified portfolios (uses β).
+  - type: mc
+    question: 'Implied volatility rises sharply. Long-call holder''s position:'
+    choices:
+      - Loses value (negative vega)
+      - Gains value (positive vega)
+      - Unchanged
+      - Becomes negative
+    correct: 1
+    explanation: Long options have positive vega. Higher IV ⇒ higher option price.
+  - type: mc
+    question: 'Modified duration of 8 years; yield falls 0.25%. Estimated price change:'
+    choices:
+      - +0.25%
+      - +1.00%
+      - +2.00%
+      - −2.00%
+    correct: 2
+    explanation: ΔP/P ≈ −D × Δy = −8 × (−0.0025) = +2%.
+  - type: mc
+    question: 'On TASE, settlement for equities is currently:'
+    choices:
+      - T+0 (same day)
+      - T+1
+      - T+2
+      - T+5
+    correct: 1
+    explanation: T+1 since the 2023 reform aligning with US markets.

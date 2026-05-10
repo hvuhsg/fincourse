@@ -1,0 +1,28 @@
+- front: IPS
+  back: 'Investment Policy Statement — written contract: return, risk, horizon, liquidity, tax, constraints.'
+- front: Risk tolerance vs. capacity
+  back: Tolerance = psychological. Capacity = financial. Use the lower.
+- front: SAA vs. TAA
+  back: Strategic = long-run target weights. Tactical = short-term tilts vs. SAA.
+- front: Rebalancing
+  back: Periodic return to SAA. Forces sell-high / buy-low discipline.
+- front: VaR
+  back: Value at Risk — loss exceeded with prob (1 − α). Doesn't describe the tail.
+- front: CVaR / ES
+  back: Average loss in the worst (1 − α) of cases. Better tail measure than VaR.
+- front: Max drawdown
+  back: Largest peak-to-trough loss. 50% drawdown ⇒ 100% gain needed to recover.
+- front: Sharpe ratio
+  back: (R − Rf) / σ. Standalone risk-adjusted return.
+- front: Information ratio
+  back: Active return / tracking error. Skill of an active manager.
+- front: Jensen α
+  back: Return above CAPM prediction. Positive α = manager skill (or luck).
+- front: Loss aversion
+  back: Losses hurt ~2× more than equal gains feel good (Kahneman/Tversky).
+- front: Disposition effect
+  back: Selling winners too early, holding losers too long. A loss-aversion symptom.
+- front: Home bias
+  back: Over-allocation to domestic securities relative to global market weight.
+- front: Brinson attribution
+  back: Decomposes excess return into allocation effect + selection effect (+ interaction).

@@ -1,0 +1,409 @@
+id: exam
+title: Final Mock State Exam
+description: >-
+  A 40-question simulated state-board exam. Time yourself: 90 minutes. Pass mark: 60%. Aim for 75%+ before the real
+  test.
+passingScore: 60
+recommendedScore: 75
+timeLimitMinutes: 90
+questions:
+  - module: m0
+    type: mc
+    question: 'Continuous compounding at 6% for 5 years grows ₪1,000 to approximately:'
+    choices:
+      - ₪1,300
+      - ₪1,338
+      - ₪1,349
+      - ₪1,500
+    correct: 2
+    explanation: 1000·e^(0.06×5) = 1000·e^0.3 ≈ ₪1,349.86.
+  - module: m0
+    type: mc
+    question: 'A 20-year mortgage of ₪1,000,000 at 5% nominal annual, monthly payments. Closest monthly payment:'
+    choices:
+      - ₪4,000
+      - ₪5,500
+      - ₪6,600
+      - ₪8,200
+    correct: 2
+    explanation: '=PMT(0.05/12, 240, -1,000,000) ≈ ₪6,599.56.'
+  - module: m0
+    type: mc
+    question: 'NPV at 8% of cash flows: −1000, +400, +400, +400, +400. NPV ≈'
+    choices:
+      - −400
+      - '+125'
+      - '+325'
+      - '+600'
+    correct: 2
+    explanation: PV of 4-yr ₪400 annuity at 8% = 400×3.3121 = 1,324.84. Less 1,000 = 324.84.
+  - module: m1
+    type: mc
+    question: 'Two stocks: σ_A = 25%, σ_B = 35%, correlation 0.4, equal weights. Portfolio σ ≈'
+    choices:
+      - 16%
+      - 23%
+      - 25.5%
+      - 30%
+    correct: 2
+    explanation: >-
+      σ²_p = 0.25·0.0625 + 0.25·0.1225 + 2·0.5·0.5·0.4·0.25·0.35 = 0.0640 + 0.0175 = 0.0815. σ ≈ 28.5%? Recomputed:
+      0.0625/4 + 0.1225/4 + 0.0175 = 0.0156+0.0306+0.0175 = 0.0637. σ≈25.2%. Closest: 25.5%.
+  - module: m1
+    type: mc
+    question: 'Beta of 1.4, market return 9%, risk-free 3%. CAPM expected return:'
+    choices:
+      - 9.0%
+      - 11.4%
+      - 12.6%
+      - 14.0%
+    correct: 1
+    explanation: 3% + 1.4 × (9% − 3%) = 3% + 8.4% = 11.4%.
+  - module: m1
+    type: mc
+    question: 'p-value of 0.03 with α = 0.05 means:'
+    choices:
+      - Fail to reject H₀
+      - Reject H₀
+      - Accept H₀
+      - Test is invalid
+    correct: 1
+    explanation: p < α ⇒ reject H₀.
+  - module: m2
+    type: mc
+    question: 'BoI cuts the policy rate by 50 bp. Most likely IMMEDIATE effect on long-term Israeli government bond prices:'
+    choices:
+      - Fall
+      - Rise
+      - Unchanged
+      - Move with stock market
+    correct: 1
+    explanation: Lower rates ⇒ higher bond prices, especially long-duration.
+  - module: m2
+    type: mc
+    question: 'Inflation in Israel breaches 6% (target 1–3%). BoI most likely to:'
+    choices:
+      - Cut rates aggressively
+      - Hold steady
+      - Raise rates
+      - Print money
+    correct: 2
+    explanation: Above-target inflation ⇒ tighten via rate hikes.
+  - module: m2
+    type: mc
+    question: 'A Nash equilibrium in an oligopoly:'
+    choices:
+      - Always maximizes social welfare
+      - Is one where no firm can profit by unilaterally deviating
+      - Requires perfect information
+      - Is illegal
+    correct: 1
+    explanation: Standard Nash definition.
+  - module: m2
+    type: mc
+    question: 'A weakening shekel against the dollar primarily benefits:'
+    choices:
+      - Israeli importers
+      - Israeli exporters & inbound tourism
+      - Israeli bond investors
+      - Israeli savers in shekel deposits
+    correct: 1
+    explanation: Cheaper ILS makes Israeli goods/services more competitive abroad.
+  - module: m3
+    type: mc
+    question: Net Income 80, Depreciation 25, ΔAR +10, ΔInventory −15, ΔAP +5. CFO ≈
+    choices:
+      - '75'
+      - '85'
+      - '105'
+      - '115'
+    correct: 3
+    explanation: 80 + 25 − 10 + 15 + 5 = 115.
+  - module: m3
+    type: mc
+    question: 'A firm sells goods on credit; the journal entry includes:'
+    choices:
+      - Debit Cash
+      - Debit AR; Credit Revenue
+      - Debit Inventory
+      - Credit AP
+    correct: 1
+    explanation: Sale on credit creates AR and revenue.
+  - module: m3
+    type: mc
+    question: 'Higher leverage with operations unchanged generally:'
+    choices:
+      - Reduces ROE
+      - Increases ROE and risk
+      - Has no effect
+      - Increases gross margin
+    correct: 1
+    explanation: 'DuPont: ROE = Margin × Turnover × Leverage. Leverage amplifies both returns and risk.'
+  - module: m3
+    type: numeric
+    question: Cash 80, AR 40, Inventory 60, Current Liab. 100. Quick ratio (round 2 dp).
+    answer: 1.2
+    tolerance: 0.02
+    explanation: (80 + 40)/100 = 1.20. Inventory is excluded from quick ratio.
+  - module: m4
+    type: mc
+    question: 'Investment advisor (יועץ) accepts a 1% trailing fee from a fund issuer. Under the 1995 Law:'
+    choices:
+      - Allowed if disclosed
+      - Not allowed — advisors must be unaffiliated and free of product-tied compensation
+      - Allowed for institutional clients only
+      - Allowed up to ₪10,000/yr
+    correct: 1
+    explanation: Advisor independence is the hallmark of the role; product compensation makes them a marketer.
+  - module: m4
+    type: mc
+    question: 'A marketer (משווק) recommends an in-house fund. They MUST:'
+    choices:
+      - Disclose the affiliation upfront and at each recommendation
+      - Refuse the engagement
+      - Use a generic risk warning only
+      - Charge a fee equal to the trail commission
+    correct: 0
+    explanation: Marketer affiliations must be disclosed clearly and continuously.
+  - module: m4
+    type: mc
+    question: 'A friend who works at a public company tells you, in confidence, the firm will miss earnings. You:'
+    choices:
+      - Buy puts immediately
+      - Tell your top clients
+      - Do nothing — refuse to trade or tip; document the conversation
+      - Short the stock for yourself only
+    correct: 2
+    explanation: MNPI ⇒ insider trading. Don't trade, don't tip; document and avoid.
+  - module: m4
+    type: mc
+    question: A start-up offers shares to 20 individual investors and 8 qualified investors. Prospectus needed?
+    choices:
+      - Yes, above 25 total
+      - No — qualified investors are excluded from the 35-investor count
+      - Yes, all offerings need a prospectus
+      - Only if raising > ₪5M
+    correct: 1
+    explanation: 20 individuals (under 35) + qualified investors (excluded) = exempt private placement.
+  - module: m4
+    type: mc
+    question: 'Client records under the Investment Advice Law must be retained for at least:'
+    choices:
+      - 1 year
+      - 3 years
+      - 7 years
+      - Forever
+    correct: 2
+    explanation: 7 years from end of year created.
+  - module: m4
+    type: mc
+    question: 'You realize your past advice was based on flawed assumptions; client has lost money. The right action:'
+    choices:
+      - Don't mention it; markets fluctuate
+      - Inform client promptly, explain, and review the recommendation
+      - Offer a personal cash reimbursement secretly
+      - Increase position sizes to "make it back"
+    correct: 1
+    explanation: Loyalty + disclosure require prompt notification. Concealment compounds the breach.
+  - module: m4
+    type: mc
+    question: 'An advisor uses a pending client trade to buy the same security personally first. This is:'
+    choices:
+      - Best execution
+      - Front running — breach of loyalty
+      - Tax planning
+      - Permitted under suitability rules
+    correct: 1
+    explanation: Trading ahead of clients on client info is front running.
+  - module: m4
+    type: mc
+    question: The ISA can do which of these? (Choose the BEST answer)
+    choices:
+      - Imprison offenders directly
+      - Investigate, fine, suspend or revoke licenses, and refer for criminal prosecution
+      - Set monetary policy
+      - Issue prospectuses
+    correct: 1
+    explanation: ISA is the regulator; prison is via courts after criminal referral.
+  - module: m4
+    type: mc
+    question: 'A client refuses to provide income / experience information. Best practice:'
+    choices:
+      - Advise based on age alone
+      - Decline to give specific recommendations until KYC is complete; warn about suitability constraints
+      - Use the most aggressive default profile
+      - Place into money market only and call it suitable
+    correct: 1
+    explanation: Without KYC, suitability cannot be assessed; advisor must abstain or limit scope.
+  - module: m4
+    type: mc
+    question: Which of the following is NOT a duty under the Investment Advice Law?
+    choices:
+      - Loyalty
+      - Suitability
+      - Disclosure
+      - Maximum returns
+    correct: 3
+    explanation: There is no "maximum returns" duty — only diligence in pursuit of the client's objectives.
+  - module: m5
+    type: mc
+    question: A 5-year zero-coupon bond, YTM 4%, face 100. Price ≈
+    choices:
+      - '80'
+      - '82.19'
+      - '85.00'
+      - '95.96'
+    correct: 1
+    explanation: 100 / 1.04⁵ = 100 / 1.2167 ≈ 82.19.
+  - module: m5
+    type: mc
+    question: 'Modified duration 7, yield rises 0.5%. Approximate % price change:'
+    choices:
+      - +3.5%
+      - −3.5%
+      - −0.5%
+      - +0.5%
+    correct: 1
+    explanation: ΔP/P ≈ −D·Δy = −7·0.005 = −3.5%.
+  - module: m5
+    type: mc
+    question: 'Stock at ₪100, 1-yr put with strike ₪95 trades at ₪3. The put''s intrinsic value is:'
+    choices:
+      - ₪0
+      - ₪3
+      - ₪5
+      - ₪95
+    correct: 0
+    explanation: Put intrinsic = max(K − S, 0) = max(95 − 100, 0) = 0. The ₪3 is all time value.
+  - module: m5
+    type: mc
+    question: 'Put-call parity: C = ₪10, S = ₪100, K = ₪95, r = 5%, t = 1. P ≈'
+    choices:
+      - ₪0.36
+      - ₪3
+      - ₪5.36
+      - ₪10
+    correct: 2
+    explanation: >-
+      P = C − S + K·e⁻ʳᵗ = 10 − 100 + 95·e⁻⁰·⁰⁵ = 10 − 100 + 90.36 = 0.36? Recompute. 95·e⁻⁰·⁰⁵ = 95·0.9512 = 90.36. P =
+      10 − 100 + 90.36 = 0.36. Closest answer is ₪0.36.
+  - module: m5
+    type: mc
+    question: 'Long call holder benefits most when:'
+    choices:
+      - Stock falls and IV rises
+      - Stock rises and IV rises
+      - Stock falls and IV falls
+      - Time passes
+    correct: 1
+    explanation: Long calls have positive Δ and positive Vega. Both moves increase value.
+  - module: m5
+    type: mc
+    question: 'Galil bonds protect mostly against:'
+    choices:
+      - Default
+      - Currency
+      - Inflation
+      - Liquidity
+    correct: 2
+    explanation: CPI-linked principal & coupons hedge inflation.
+  - module: m5
+    type: mc
+    question: 'CAPM: SML plots:'
+    choices:
+      - Return vs. σ
+      - Return vs. β
+      - σ vs. correlation
+      - YTM vs. duration
+    correct: 1
+    explanation: 'Security Market Line: expected return on y-axis, β on x-axis.'
+  - module: m5
+    type: mc
+    question: 'Two perfectly negatively correlated assets, equal weights, σ_A = σ_B = 25%. Portfolio σ:'
+    choices:
+      - 0%
+      - 12.5%
+      - 25%
+      - 50%
+    correct: 0
+    explanation: ρ = −1 ⇒ |w₁σ₁ − w₂σ₂| = 0.
+  - module: m5
+    type: mc
+    question: 'Forward price (no dividends): S = 200, r = 6%, t = 0.5 yr (semi-annual cont. comp). F ≈'
+    choices:
+      - '200.0'
+      - '203.0'
+      - '206.1'
+      - '212.4'
+    correct: 2
+    explanation: F = 200·e^(0.06×0.5) = 200·e^0.03 ≈ 200·1.0305 = 206.09.
+  - module: m5
+    type: mc
+    question: 'TASE current settlement cycle for equities is:'
+    choices:
+      - T+0
+      - T+1
+      - T+2
+      - T+5
+    correct: 1
+    explanation: T+1 since the 2023 reform.
+  - module: m6
+    type: mc
+    question: 'A 60/40 portfolio drifts to 75/25 after a strong equity year. Best practice:'
+    choices:
+      - Hold — momentum
+      - Rebalance back toward 60/40
+      - Move to 90/10
+      - Sell to cash
+    correct: 1
+    explanation: Rebalancing enforces SAA discipline.
+  - module: m6
+    type: mc
+    question: A drawdown of 50% requires what gain to recover?
+    choices:
+      - 50%
+      - 67%
+      - 100%
+      - 150%
+    correct: 2
+    explanation: 1/(1−0.5) − 1 = 100%.
+  - module: m6
+    type: mc
+    question: '"Information ratio" measures:'
+    choices:
+      - Active return / tracking error
+      - Total return / σ
+      - Return / β
+      - Return / drawdown
+    correct: 0
+    explanation: IR = active return / TE.
+  - module: m6
+    type: mc
+    question: 'A retiree drawing income, low risk capacity, 5–10 yr horizon. Best allocation:'
+    choices:
+      - 90/10 equity/bond
+      - 60/40
+      - 30% equity, 60% bonds, 10% cash
+      - 100% small-cap
+    correct: 2
+    explanation: Income-focused, low capacity ⇒ bond-heavy with cash buffer.
+  - module: m6
+    type: mc
+    question: 'A client constantly chases last year''s top fund. This is:'
+    choices:
+      - Rational
+      - Loss aversion
+      - Recency / herding bias
+      - Anchoring
+    correct: 2
+    explanation: Following recent winners is recency / herding.
+  - module: m6
+    type: mc
+    question: 'Brinson attribution: positive selection, negative allocation effect:'
+    choices:
+      - Picked good stocks within wrongly-weighted sectors
+      - Allocated to right sectors with bad picks
+      - Both portfolio and benchmark beat market
+      - Information ratio is zero
+    correct: 0
+    explanation: Selection +, Allocation − ⇒ stock picks were good but sector tilts were wrong.

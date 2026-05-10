@@ -1,0 +1,46 @@
+id: m5-l4
+title: Market structure — TASE & globally
+duration: 6
+cards:
+  - type: intro
+    emoji: 🏛️
+    title: Where the orders go
+    body: >-
+      The Tel Aviv Stock Exchange (TASE / הבורסה) operates an electronic order-driven market. Knowing the mechanics
+      matters for the exam.
+  - type: table
+    title: TASE essentials
+    headers:
+      - Topic
+      - Detail
+    rows:
+      - - Trading hours
+        - ~09:30 – 17:30 IDT (continuous trading; opening/closing auctions)
+      - - Indices
+        - TA-35 (large cap), TA-90, TA-125, TA-Banks, TA-Tech-Elite
+      - - Settlement
+        - T+1 for most equities (since 2023 reform)
+      - - Continuous + auction
+        - Opening/closing auctions set price; intraday is continuous
+      - - Market makers
+        - Provide two-sided quotes for liquidity
+      - - Indexed bonds
+        - 'Israeli specialty: Galil/Shahar (Shahar = nominal, Galil = CPI-linked)'
+  - type: concept
+    title: Order types
+    bullets:
+      - Limit order — price-bounded
+      - Market order — execute now at best available
+      - IOC, FOK — duration variants
+      - Stop / stop-limit — triggered orders
+  - type: check
+    q:
+      type: mc
+      question: 'A "Galil" bond has cash flows that are:'
+      choices:
+        - Fixed in nominal shekels
+        - Linked to the Israeli CPI
+        - Linked to the dollar
+        - Floating LIBOR + spread
+      correct: 1
+      explanation: Galil = CPI-indexed Israeli government bond. Shahar = nominal fixed.
